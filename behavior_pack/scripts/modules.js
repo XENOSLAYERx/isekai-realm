@@ -1,2 +1,3 @@
 // Feature modules in load order. Each may export startup(ev), start() and init().
-export const MODULES = [];
+import * as sites from "./world/sites.js";
+export const MODULES = [sites];

@@ -3,3 +3,4 @@ from mobs_humanoid import MODELS
 import mobs_beast
 from mobs_beast import VARIANTS
 from npcs import NPCS
+import npcs2
