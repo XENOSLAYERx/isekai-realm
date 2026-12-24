@@ -1,0 +1,1451 @@
+{
+ "format_version": "1.20.20",
+ "sound_definitions": {
+  "isk.cast_fire": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_fire",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.cast_water": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_water",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_wind": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_wind",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.cast_earth": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_earth",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.cast_lightning": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_lightning",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.cast_ice": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_ice",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_light": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_light",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_darkness": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_darkness",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_space": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_space",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_gravity": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_gravity",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_time": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_time",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_healing": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_healing",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_summoning": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_summoning",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_necromancy": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_necromancy",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_blood": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_blood",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.cast_spirit": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_spirit",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_chaos": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_chaos",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.cast_physical": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/cast_physical",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_fire": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_fire",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_water": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_water",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_wind": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_wind",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_earth": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_earth",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_lightning": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_lightning",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_ice": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_ice",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_light": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_light",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_darkness": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_darkness",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_space": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_space",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_gravity": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_gravity",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_time": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_time",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_healing": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_healing",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_summoning": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_summoning",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_necromancy": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_necromancy",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_blood": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_blood",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_spirit": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_spirit",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.hit_chaos": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_chaos",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_physical": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_physical",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.dash": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/dash",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.blink": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/blink",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.slash": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/slash",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.slash_heavy": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/slash_heavy",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.slash_low": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/slash_low",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.leap": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/leap",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.vanish": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/vanish",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.buff": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/buff",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.shield": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/shield",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.summon": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/summon",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.timestop": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/timestop",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.mark": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/mark",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.ready": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/ready",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.tick": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/tick",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.ui_deny": {
+   "category": "ui",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/ui_deny",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.ui_click": {
+   "category": "ui",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/ui_click",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.ui_talk": {
+   "category": "ui",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/ui_talk",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.skill_up": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/skill_up",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.skill_get": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/skill_get",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.evolve_start": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/evolve_start",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.evolve": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/evolve",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.revive": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/revive",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.dice": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/dice",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.devour": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/devour",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.transform": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/transform",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.transform_hit": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/transform_hit",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.transform_end": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/transform_end",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.parry": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/parry",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.perfect": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/perfect",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.guard": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/guard",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.guardbreak": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/guardbreak",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.hit_heavy": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/hit_heavy",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.windup": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/windup",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.boss_windup": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/boss_windup",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.boss_phase": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/boss_phase",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.boss_down": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/boss_down",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.beam": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/beam",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.levelup": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/levelup",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.title": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/title",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.loot": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/loot",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.loot_epic": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/loot_epic",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.loot_legend": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/loot_legend",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.potion": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/potion",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.equip": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/equip",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.upgrade": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/upgrade",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.upgrade_fail": {
+   "category": "player",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/upgrade_fail",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_gob_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_gob_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_gob_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_gob_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_gob_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_gob_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_orc_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_orc_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_orc_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_orc_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_orc_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_orc_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_bone_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_bone_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_bone_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_bone_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_bone_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_bone_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_dead_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_dead_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_dead_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_dead_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_dead_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_dead_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_ghost_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_ghost_idle",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.v_ghost_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_ghost_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.v_ghost_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_ghost_death",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.v_beast_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_beast_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_beast_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_beast_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_beast_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_beast_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_small_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_small_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_small_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_small_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_small_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_small_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_drake_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_drake_idle",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.v_drake_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_drake_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_drake_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_drake_death",
+     "volume": 1.0,
+     "load_on_low_memory": false
+    }
+   ]
+  },
+  "isk.v_slime_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_slime_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_slime_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_slime_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_slime_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_slime_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_stone_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_stone_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_stone_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_stone_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_stone_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_stone_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_man_idle": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_man_idle",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_man_hurt": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_man_hurt",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.v_man_death": {
+   "category": "hostile",
+   "max_distance": 40.0,
+   "min_distance": 5.0,
+   "sounds": [
+    {
+     "name": "sounds/isekai/v_man_death",
+     "volume": 1.0,
+     "load_on_low_memory": true
+    }
+   ]
+  },
+  "isk.music_town": {
+   "category": "music",
+   "sounds": [
+    {
+     "name": "sounds/isekai/music_town",
+     "stream": true,
+     "volume": 0.45,
+     "is3D": false
+    }
+   ]
+  },
+  "isk.music_wilds": {
+   "category": "music",
+   "sounds": [
+    {
+     "name": "sounds/isekai/music_wilds",
+     "stream": true,
+     "volume": 0.45,
+     "is3D": false
+    }
+   ]
+  },
+  "isk.music_dungeon": {
+   "category": "music",
+   "sounds": [
+    {
+     "name": "sounds/isekai/music_dungeon",
+     "stream": true,
+     "volume": 0.45,
+     "is3D": false
+    }
+   ]
+  },
+  "isk.music_boss": {
+   "category": "music",
+   "sounds": [
+    {
+     "name": "sounds/isekai/music_boss",
+     "stream": true,
+     "volume": 0.45,
+     "is3D": false
+    }
+   ]
+  },
+  "isk.music_threshold": {
+   "category": "music",
+   "sounds": [
+    {
+     "name": "sounds/isekai/music_threshold",
+     "stream": true,
+     "volume": 0.45,
+     "is3D": false
+    }
+   ]
+  },
+  "isk.music_dark": {
+   "category": "music",
+   "sounds": [
+    {
+     "name": "sounds/isekai/music_dark",
+     "stream": true,
+     "volume": 0.45,
+     "is3D": false
+    }
+   ]
+  }
+ }
+}

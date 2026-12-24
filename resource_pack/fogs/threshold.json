@@ -1,0 +1,16 @@
+{
+ "format_version": "1.16.100",
+ "minecraft:fog_settings": {
+  "description": {
+   "identifier": "isekai:threshold"
+  },
+  "distance": {
+   "air": {
+    "fog_start": 24,
+    "fog_end": 90,
+    "fog_color": "#1a1430",
+    "render_distance_type": "fixed"
+   }
+  }
+ }
+}

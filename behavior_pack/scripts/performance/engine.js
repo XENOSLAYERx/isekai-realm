@@ -8,7 +8,7 @@ export const TIERS = [
 export const M = { mspt: 50, worst: 50, load: 0, tracked: 0, projectiles: 0, fields: 0, sent: 0, culled: 0, sentS: 0, culledS: 0, scale: 1 };
 const V = new Map();   // per viewer: tier, budget
 let last = Date.now(), acc = 0, n = 0, worst = 0;
-const DEF = { mode: "auto", skill: 1, combat: 1, form: 1, cosmetic: 1, ui: 2, shake: true, sound: 1, diag: false, dmgnum: true };
+const DEF = { mode: "auto", skill: 1, combat: 1, form: 1, cosmetic: 1, ui: 2, shake: true, sound: 1, music: .6, diag: false, dmgnum: true };
 export const defaults = () => ({ ...DEF });
 /** First guess comes from what the client reports about itself; when it reports nothing we start in the middle. */
 export function hint(p) {

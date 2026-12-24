@@ -1,0 +1,16 @@
+{
+ "format_version": "1.16.100",
+ "minecraft:fog_settings": {
+  "description": {
+   "identifier": "isekai:d_slime_hollow"
+  },
+  "distance": {
+   "air": {
+    "fog_start": 14,
+    "fog_end": 56,
+    "fog_color": "#1c3a30",
+    "render_distance_type": "fixed"
+   }
+  }
+ }
+}

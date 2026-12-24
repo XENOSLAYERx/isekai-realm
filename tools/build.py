@@ -16,7 +16,7 @@ def generate(fast=False):
         import vfx_textures, vfx_particles, anims, gen_models, gen_player
         for m in (vfx_textures, vfx_particles, anims, gen_models, gen_player): m.build()
     L += gen_items.build(); L += gen_entities.build(); L += gen_blocks.build()
-    for n in ('gen_ui', 'gen_sounds', 'gen_world'):
+    for n in ('gen_ui', 'gen_sounds', 'gen_world') if not fast else ('gen_ui',):
         if os.path.exists(os.path.dirname(os.path.abspath(__file__))+f'/{n}.py'): L += __import__(n).build() or []
     return L
 def lang(L):

@@ -1,0 +1,1283 @@
+{
+ "entity_sounds": {
+  "entities": {
+   "isekai:ancient_colossus": {
+    "volume": 1.0,
+    "pitch": [
+     0.662,
+     0.778
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_stone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_stone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_stone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:arcane_turret": {
+    "volume": 1.0,
+    "pitch": [
+     1.38,
+     1.62
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_stone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_stone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_stone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:bandit": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_man_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:bandit_captain": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_man_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:basilisk": {
+    "volume": 1.0,
+    "pitch": [
+     1.052,
+     1.236
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_drake_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_drake_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_drake_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:crimson_dragon": {
+    "volume": 1.0,
+    "pitch": [
+     0.662,
+     0.778
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_drake_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_drake_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_drake_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:demon_lord": {
+    "volume": 1.0,
+    "pitch": [
+     0.563,
+     0.661
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_orc_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_orc_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_orc_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:dire_wolf": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_beast_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_beast_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_beast_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:earth_drake": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_drake_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_drake_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_drake_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:elder_lich": {
+    "volume": 1.0,
+    "pitch": [
+     0.464,
+     0.544
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_ghost_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_ghost_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_ghost_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:fallen_seraph": {
+    "volume": 1.0,
+    "pitch": [
+     0.795,
+     0.933
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_ghost_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_ghost_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_ghost_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:gazer": {
+    "volume": 1.0,
+    "pitch": [
+     0.567,
+     0.665
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_ghost_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_ghost_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_ghost_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:ghoul": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_dead_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_dead_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_dead_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:goblin_archer": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:goblin_champion": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:goblin_king": {
+    "volume": 1.0,
+    "pitch": [
+     0.662,
+     0.778
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:goblin_scout": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:goblin_shaman": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:goblin_spear": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:harpy": {
+    "volume": 1.0,
+    "pitch": [
+     0.644,
+     0.756
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_small_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_small_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_small_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:hell_knight": {
+    "volume": 1.0,
+    "pitch": [
+     0.688,
+     0.808
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_orc_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_orc_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_orc_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:hobgoblin": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:horned_rabbit": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_small_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_small_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_small_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:imp": {
+    "volume": 1.0,
+    "pitch": [
+     1.242,
+     1.458
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_gob_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_gob_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_gob_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:mimic": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_stone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_stone_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_adventurer": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_angel_keeper": {
+    "volume": 1.0,
+    "pitch": [
+     1.15,
+     1.35
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_archmage": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_beast_chief": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_blacksmith": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_curator": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_dark_elf": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_demon_noble": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_dragon_warden": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_elf_elder": {
+    "volume": 1.0,
+    "pitch": [
+     1.15,
+     1.35
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_guard": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_guildmaster": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_king": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_merchant": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_noble": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_oracle": {
+    "volume": 1.0,
+    "pitch": [
+     1.15,
+     1.35
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_priestess": {
+    "volume": 1.0,
+    "pitch": [
+     1.15,
+     1.35
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_swordmaster": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_undead_steward": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_villager_f": {
+    "volume": 1.0,
+    "pitch": [
+     1.15,
+     1.35
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:npc_villager_m": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     }
+    }
+   },
+   "isekai:ogre": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_orc_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_orc_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_orc_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:orc_warrior": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_orc_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_orc_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_orc_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:rune_golem": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_stone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_stone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_stone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:sentinel": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_stone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_stone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_stone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:skeleton_knight": {
+    "volume": 1.0,
+    "pitch": [
+     0.648,
+     0.76
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_bone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_bone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_bone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:skeleton_soldier": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_bone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_bone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_bone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:slime": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_slime_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_slime_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_slime_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:slime_sovereign": {
+    "volume": 1.0,
+    "pitch": [
+     0.662,
+     0.778
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_slime_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_slime_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_slime_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:spirit_fox": {
+    "volume": 1.0,
+    "pitch": [
+     0.828,
+     0.972
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_beast_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_beast_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_beast_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:summon_skeleton": {
+    "volume": 1.0,
+    "pitch": [
+     0.966,
+     1.134
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_bone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_bone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_bone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:summon_wolf": {
+    "volume": 1.0,
+    "pitch": [
+     0.966,
+     1.134
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_beast_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_beast_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_beast_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:thunder_boar": {
+    "volume": 1.0,
+    "pitch": [
+     0.69,
+     0.81
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_beast_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_beast_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_beast_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:treant": {
+    "volume": 1.0,
+    "pitch": [
+     0.567,
+     0.665
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_stone_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_stone_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_stone_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:troll": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_orc_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_orc_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_orc_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:veil_inquisitor": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_man_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_man_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_man_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:void_eye": {
+    "volume": 1.0,
+    "pitch": [
+     0.464,
+     0.544
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_ghost_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_ghost_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_ghost_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:wisp": {
+    "volume": 1.0,
+    "pitch": [
+     0.92,
+     1.08
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_ghost_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_ghost_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_ghost_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:wraith": {
+    "volume": 1.0,
+    "pitch": [
+     0.828,
+     0.972
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_ghost_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_ghost_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_ghost_idle",
+      "volume": 0.5
+     }
+    }
+   },
+   "isekai:wyvern": {
+    "volume": 1.0,
+    "pitch": [
+     0.81,
+     0.95
+    ],
+    "events": {
+     "hurt": {
+      "sound": "isk.v_drake_hurt",
+      "volume": 0.8
+     },
+     "death": {
+      "sound": "isk.v_drake_death",
+      "volume": 0.9
+     },
+     "ambient": {
+      "sound": "isk.v_drake_idle",
+      "volume": 0.5
+     }
+    }
+   }
+  }
+ }
+}
