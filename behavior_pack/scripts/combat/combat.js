@@ -1,0 +1,69 @@
+// Moment-to-moment combat: combos, dash, dodge, guard and parry, weapon techniques, artifact powers.
+import { InputButton, ButtonState, system, world, InputPermissionCategory } from "@minecraft/server";
+import { add, after, alive, chance, clamp, flat, hpOf, isPlayer, mul, now, pick, rnd, rotY, sub, up, yawOf, guard } from "../core/util.js";
+import * as fx from "../fx/fx.js";
+import { WEAPONS } from "../data/gen_items.js";
+import { FORM } from "../data/races.js";
+import { all, cnt, has, sess, uq } from "../core/state.js";
+import { compute, giveMp, healP, maxHp, setOf, shield, buff } from "../core/stats.js";
+import { deal, hook, isBoss, isElite, info } from "../core/damage.js";
+import * as st from "../core/status.js";
+import { around, center, cone, inLine, allies } from "./targets.js";
+import { shoot, sweep } from "./projectiles.js";
+import { cast, say } from "../skills/skills.js";
+import { OPS, dashTo, moveDir, strike } from "../skills/ops.js";
+import { emit, on } from "../core/bus.js";
+import { summon } from "../entities/allies.js";
+// interval, reach, arc, combo multipliers, trail colour
+const WT = { sword: [9, 3.6, 110, [1, 1.05, 1.15, 1.65]], greatsword: [15, 4.3, 130, [1.05, 1.15, 1.9]], dagger: [6, 3, 90, [.95, 1, 1, 1.1, 1.8]], spear: [10, 5, 40, [1, 1.1, 1.7]], bow: [10, 2.6, 80, [1, 1, 1.2]], staff: [11, 3.2, 100, [1, 1.05, 1.4]], scythe: [13, 4.4, 170, [1, 1.1, 1.75]], tome: [11, 2.8, 90, [1, 1, 1.3]], fist: [8, 3, 80, [1, 1, 1.4]] };
+const GLOW = { iron: "#e8eef4", steel: "#c6dcff", mythril: "#7af4ff", sunsteel: "#ffcf5a", dragon: "#ff6a3a", void: "#c86aff" }; const ARTC = { crownsplitter: "#7ed957", sovereign_ladle: "#ff7af0", foxfire_fang: "#8ad8ff", gravecaller: "#6affa0", colossus_heart: "#ffd24a", dawnless: "#fff2c0", hellbrand: "#ff5a1a", ignivar_wing: "#ff8a2a", worldeye: "#c86aff", first_oath: "#7afff0" };
+export const trailCol = s => s.D?.w ? s.D.w.art ? ARTC[s.D.w.art] : GLOW[s.D.w.tier] : "#f4f0e4"; const kindW = s => s.D?.w?.type ?? "fist";
+const armed = s => !!s.D?.w || /sword|axe|trident|mace|spear/.test(s.D?.g.item ?? "");
+/** One basic attack. The vanilla hit (if any) already landed; the swing cleaves whatever else is in the arc. */
+function swing(s) {
+  const p = s.p, n = now(), T = WT[kindW(s)]; if (!armed(s) && !s.form) return; if (n - (s.sw ?? -99) < 3) return; const fast = n - (s.sw ?? -99) < T[0] * .7, fin = !!s.finNext; s.sw = n; const step = s.combo ?? 0, dir = flat(p.getViewDirection()), l = up(p.location, 1.1), c = s.form ? FORM[s.form.id].c : trailCol(s), air = !p.isOnGround, heavy = ["greatsword", "scythe"].includes(kindW(s));
+  if (air && p.isSneaking && (s.pl ?? 0) < n && s.st >= 15) { s.pl = n + 40; s.st -= 15; OPS.leap({ p, s, sk: { id: "plunge", el: "physical", mar: 1 }, el: "physical", pow: s.D.mpow * s.D.atk * .8, dir, a: {}, lvl: 1 }, { up: .1, fwd: .2, slam: { d: 1.6, rad: 3.4, up: .4, st: ["stun", 14], heavy: 1 } }); fx.pa(p, "aerial"); resetCombo(s); return; }
+  fx.pa(p, fin ? heavy ? "spin" : "finisher" : kindW(s) === "spear" ? "thrust" : ["slash1", "slash2", "slash3"][step % 3]);
+  const y = yawOf(dir) - 90; if (kindW(s) === "spear" && !fin) fx.p(p.dimension, "pierce", add(l, dir, 1), { s: 3, d: dir, c }, "combat"); else if (fin) { fx.p(p.dimension, heavy ? "slash_spin" : "slash_heavy", add(l, dir, heavy ? 0 : 1.2), { s: T[1] * .8, a: 20, d: dir, c }, "combat"); } else fx.p(p.dimension, step % 3 === 2 ? "slash_v" : "slash_h", add(l, dir, .9), { s: T[1] * .62, a: step % 3 === 2 ? 40 : y + (step % 2 ? 180 : 0), d: dir, c }, "combat");
+  fx.snd(p.dimension, fin ? "slash_heavy" : heavy ? "slash_low" : "slash", l, fin ? .9 : .55, 1 + step * .06); s.D.w && emit("swing", s, fin);
+  const mult = (s.comboM ?? 1) * (fast ? .4 : 1), base = (s.D.w ? s.D.w.dmg * (1 + s.D.g.up * (has(s, "dwarf", 1) ? .09 : .06)) * (s.D.w.lvl > s.d.lvl + 5 ? .6 : 1) : 4) * s.D.atk * mult; const hits = s.vhit && n - s.vhit.t <= 1 ? s.vhit.ids : new Set(); const L = kindW(s) === "spear" ? inLine(p, p.dimension, up(p.location, 1), dir, T[1], 1.4, true) : cone(p, p.dimension, p.location, dir, T[1], fin && heavy ? 360 : T[2], true); let k = hits.size, first = null;
+  for (const e of L) { if (hits.has(e.id)) { first ??= e; continue; } if (k >= (heavy ? 6 : 4)) break; const v = deal(p, e, base * (k ? .6 : 1), { el: s.wEl ?? "physical", melee: 1, heavy: fin, fin, push: fin ? .55 : .12, up: fin ? .22 : air ? .24 : .05 }); if (v) { k++; first ??= e; emit("melee", { p, s, t: e, melee: true, fin, el: s.wEl ?? "physical" }, v); } }
+  if (k) { const q = first && alive(first) ? center(first) : add(l, dir, 2); fx.p(p.dimension, "hit_spark", q, { s: fin ? 1.8 : 1.1, c }, "combat"); fx.snd(p.dimension, fin ? "hit_heavy" : "hit_physical", q, fin ? .9 : .6, 1); if (fin) { fx.shake(p.dimension, q, 7, .2, .15); cnt(s, "finisher"); emit("finisher", s, first); art(s, first, "fin"); } art(s, first, "hit"); if (air) try { p.applyKnockback({ x: dir.x * .1, z: dir.z * .1 }, .18); } catch { } }
+  if (!fast) { s.combo = fin ? 0 : step + 1; s.comboT = n; const M = T[3]; s.comboM = M[Math.min(s.combo, M.length - 1)]; s.finNext = s.combo >= M.length - 1; }
+}
+const resetCombo = s => { s.combo = 0; s.comboM = 1; s.finNext = false; };
+// ---------------------------------------------------------------- artifact weapon powers
+function art(s, t, ev) {
+  const A = s.D.w?.art, p = s.p, D = p.dimension, u = s.u; if (!A) return; u.ah = (u.ah ?? 0) + (ev === "hit" ? 1 : 0); const C = { p, s, sk: { id: "art_" + A, el: "physical", mar: 1 }, el: "physical", pow: s.D.mpow * s.D.atk, dir: flat(p.getViewDirection()), a: {}, lvl: 5 };
+  if (A === "crownsplitter" && ev === "hit" && u.ah % 4 === 0) OPS.lane({ ...C, el: "earth", sk: { ...C.sk, el: "earth" } }, { d: .7, len: 8, wid: 2.4, up: .3 }); if (A === "dawnless" && ev === "hit" && t && alive(t)) { const e = u.dl ? "light" : "darkness"; u.dl = !u.dl; fx.el(D, e, "burst", center(t), { s: 1.1 }); strike({ ...C, el: e }, t, .35, {}, e); }
+  if (A === "colossus_heart" && ev === "fin") OPS.pull(C, { rad: 7, f: .9 }); if (A === "hellbrand" && ev === "hit" && t && alive(t)) { if (st.get(t, "burn")) healP(s, 1); st.apply(t, "burn", 100, p, 1.3); } if (A === "first_oath" && ev === "hit" && u.ah % 10 === 0) { const v = Math.min(u.oath ?? 0, s.D.mpow * s.D.atk * 8); u.oath = 0; fx.el(D, "light", "sig", p.location, { s: 1.8 }); for (const e of around(p, D, p.location, 7)) deal(p, e, v * .6, { el: "light", art: 1, crit: false }); fx.el(D, "light", "ring", up(p.location, .2), { s: 3 }); }
+}
+// ---------------------------------------------------------------- movement
+const stCost = (s, v) => v * (setOf(s, "ranger") ? .6 : 1);
+function airDash(s) { const p = s.p, n = now(), c = stCost(s, 20); if (s.air || (s.busy ?? 0) > n + 4 || s.st < c || (s.dashT ?? 0) > n) return false; if (p.isFlying || p.isGliding || p.isInWater || p.isClimbing) return false; s.air = 1; s.st -= c; s.dashT = n + 8; dash(s, 6.4, .22, 6); return true; }
+function dash(s, d, u, i) { const p = s.p, dir = moveDir({ p, dir: p.getViewDirection(), a: null }), o = { ...p.location }; s.dodge = now() + i; dashTo(p, dir, d, u); fx.pa(p, "dash"); fx.p(p.dimension, "dash", o, { d: dir, c: s.form ? FORM[s.form.id].c : "#e8f4ff" }, "combat"); fx.p(p.dimension, "dust", o, { s: .8 }, "combat"); fx.snd(p.dimension, "dash", o, .6, rnd(.95, 1.1)); s.combat = Math.max(s.combat, now() - 80); emit("dash", s, o, dir); }
+function dodge(s) { const p = s.p, n = now(), c = stCost(s, 16); if ((s.dashT ?? 0) > n || s.st < c || p.isFlying || !p.isOnGround && s.air) return false; s.st -= c; s.dashT = n + 9; s.guard = false; dash(s, 4.6, .1, (has(s, "beastkin") ? 12 : 9) + (s.d.set.assist ? 3 : 0)); cnt(s, "rolls"); return true; }
+// ---------------------------------------------------------------- events
+export function init() {
+  world.afterEvents.playerSwingStart.subscribe(guard("swing", e => { const s = sess(e.player); if (!s?.D || !s.d.origin || s.scene) return; const src = String(e.swingSource); if (src === "Attack" || src === "Mine" && armed(s) && cone(s.p, s.p.dimension, s.p.location, flat(s.p.getViewDirection()), 3.6, 110).length) swing(s); }));
+  world.afterEvents.playerButtonInput.subscribe(guard("button", e => {
+    const s = sess(e.player), p = e.player, n = now(); if (!s?.D || !s.d.origin || s.scene || !alive(p)) return; const down = e.newButtonState === ButtonState.Pressed;
+    if (e.button === InputButton.Jump && down) { if (!p.isOnGround && n - (s.gnd ?? 0) > 3) airDash(s); return; }
+    if (e.button === InputButton.Sneak) { if (down) { if (n - (s.snk ?? -99) <= 8) { s.snk = -99; if (dodge(s)) return; } s.snk = n; if (armed(s) && (s.guardBreak ?? 0) < n) { s.guard = true; s.guardT = n; if (n - s.combat < 200) { fx.pa(p, "guard"); } } } else s.guard = false; }
+  }));
+  world.afterEvents.playerHotbarSelectedSlotChange.subscribe(guard("slot", e => { const s = sess(e.player); if (s?.D) { resetCombo(s); compute(s); } }));
+  world.afterEvents.playerInventoryItemChange.subscribe(guard("inv", e => { const s = sess(e.player); if (s) s.dirtyGear = 1; }));
+  on("perfect", (s, src) => { if ((s.pfT ?? 0) > now()) return; s.pfT = now() + 10; const p = s.p; cnt(s, "dodge"); s.st = Math.min(s.D.st, s.st + 14); if (s.d.skills.battle_instinct) giveMp(s, 10); if (s.d.set.assist !== 2) s.msg = { t: "§bPerfect Dodge", until: now() + 18 }; fx.p(p.dimension, "afterimage", p.location, { c: "#8ad8ff" }, "combat"); fx.p(p.dimension, "time_ring", up(p.location, .3), { s: 1.4 }, "combat"); fx.snd(p.dimension, "perfect", p.location, .8, 1); buff(s, { n: "Momentum", mods: { crit: .15 }, t: 40, quiet: 1 }); if (src && alive(src) && !isPlayer(src)) st.apply(src, "slow", 20, p); }, "perfect");
+  on("parry", (s, src, v, stance) => { const p = s.p, d = p.getViewDirection(), q = add(up(p.location, 1.2), flat(d), .8); cnt(s, "parry"); fx.pa(p, "parry"); fx.p(p.dimension, "parry", q, { s: 1.4 }, "combat"); fx.p(p.dimension, "parry_ring", q, { s: 1.4 }, "combat"); fx.snd(p.dimension, "parry", q, 1, 1); fx.shake(p.dimension, q, 6, .18, .12); s.st = Math.min(s.D.st, s.st + 12); s.msg = { t: "§ePerfect Parry", until: now() + 18 }; if (s.d.skills.battle_instinct) giveMp(s, 12); if (setOf(s, "guild")) shield(s, maxHp(s) * .2, 120); sweep(p, q, 3); if (src && alive(src)) { st.apply(src, "stun", 26, p, 1, isBoss(src)); const m = info(src); if (m?.cast && !m.boss) m.cast = null; deal(p, src, s.D.mpow * s.D.atk * (stance ? 1.4 : .9), { el: "physical", melee: 1, heavy: 1, push: .5 }); if (!isPlayer(src)) fx.anim(src, `${rigOf(src)}.stagger`); } s.finNext = true; s.comboM = 1.7; s.comboT = now(); }, "parry");
+  on("guard", (s, src, v, el) => { const p = s.p; cnt(s, "guard"); fx.p(p.dimension, "guard", add(up(p.location, 1.1), flat(p.getViewDirection()), .7), { s: 1.1, c: fx.EL[el] ?? "#ffffff" }, "combat"); fx.snd(p.dimension, "guard", p.location, .7, 1); }, "guard"); on("guardbreak", s => { s.guard = false; s.msg = { t: "§cGuard broken!", until: now() + 30 }; fx.snd(s.p.dimension, "guardbreak", s.p.location, .9, 1); st.apply(s.p, "slow", 40, null); fx.shakeP(s.p, .3, .3); });
+  on("hurt", (s, src, v) => { const p = s.p; fx.p(p.dimension, "hit_flash", up(p.location, 1.1), { s: .8, c: "#ff4a4a" }, "combat"); fx.shakeP(p, clamp(v * .03, .04, .35), .15); if (!s.buffs.some(b => b.steady) && !uq(s, "berserker")) resetCombo(s); }, "hurtfx");
+  on("dealt", (c, v) => { if (c.crit && c.s.D.w?.art === "foxfire_fang" && !c.fox && c.melee) { const p = c.p; for (let i = 0; i < 2; i++) shoot({ src: p, dim: p.dimension, pos: up(p.location, 1.6 + i * .4), dir: rotY(p.getViewDirection(), i ? 60 : -60), sp: .9, home: .25, rad: .6, life: 50, el: "spirit", draw: q => fx.p(p.dimension, "spirit_trail", q, { s: .8 }), onHit: e => deal(p, e, c.s.D.mpow * .5, { el: "spirit", fox: 1, crit: false }) }); } if (c.s.D.w?.art === "first_oath") c.s.u.oath = (c.s.u.oath ?? 0) + v * .12; }, "art");
+  on("kill", (p, t) => { const s = sess(p), A = s?.D?.w?.art; if (!A) return; if (A === "sovereign_ladle") { for (const q of allies(p, 9)) { const z = sess(q); if (z?.D) { healP(z, maxHp(z) * .06); fx.p(q.dimension, "absorb", up(t.location, .6), { d: sub(up(q.location, 1), up(t.location, .6)), c: "#ff7af0" }); } } } else if (A === "gravecaller" && chance(isElite(t) ? .6 : .22)) summon(p, "summon_skeleton", { ...t.location }, 700, 5); }, "artkill");
+  on("cast", (s, k, C) => { if (k.id === "wt_bow2" && s.D.w?.art === "ignivar_wing") after(4, () => { if (alive(s.p)) { OPS.beam({ ...C, el: "fire", dir: s.p.getViewDirection(), sk: { ...C.sk, el: "fire" } }, { d: 1.6, len: 24, wid: 2.2, st: ["burn", 120] }); fx.snd(s.p.dimension, "hit_fire", s.p.location, 1, .8); } }, "ignivar"); }, "artcast");
+  // archery: arrows fired from our bows inherit script damage through meleeOut; holding use charges a stronger shot
+  system.runInterval(guard("combat.tick", () => { const n = now(); for (const s of all()) { const p = s.p; if (!s.D || !s.d.origin || !p.isValid) continue; if (p.isOnGround) { s.air = 0; s.gnd = n; } if (s.combo && n - s.comboT > 34) resetCombo(s); if (s.guard && !p.isSneaking) s.guard = false; if ((s.guard ? n % 3 === 0 : n - (s.dashT ?? 0) > 6) && s.st < s.D.st) s.st = Math.min(s.D.st, s.st + s.D.str * (p.isSprinting ? .55 : .95)); if (s.guard && n % 20 === 0 && n - s.combat < 160) fx.pa(p, "guard"); if (s.dirtyGear) { s.dirtyGear = 0; compute(s); } } }), 1);
+}
+import { MOBS } from "../data/gen_mobs.js"; export const rigOf = e => MOBS[e.typeId.slice(7)]?.rig ?? "biped";
+/** Weapon technique (use) / second technique (sneak + use) / transformation arts while transformed. */
+export function technique(p, alt) { const s = sess(p); if (!s?.D) return; if (s.form) { cast(p, FORM[s.form.id].sk[alt ? 1 : 0]); return; } const w = s.D.w; if (!w) return; cast(p, `wt_${w.type}${alt ? "2" : ""}`); }
+void [WEAPONS, mul, pick, hpOf, InputPermissionCategory, say, isElite];
