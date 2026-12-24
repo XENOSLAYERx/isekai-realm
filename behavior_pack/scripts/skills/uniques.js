@@ -14,6 +14,7 @@ import { around, center, aim, cone, inLine } from "../combat/targets.js";
 import { shoot, sweep } from "../combat/projectiles.js";
 import { learn, randomSkill, cdLeft, label } from "./skills.js";
 import { emit, on } from "../core/bus.js";
+import { gold } from "../player/wallet.js";
 import { summon, register } from "../entities/allies.js";
 const pr = s => { const h = hpOf(s.p); return h ? h.currentValue / h.effectiveMax : 1; }; const T3 = (n, a) => a[n - 1];
 /** Weighted draw. Every summoned player gets exactly one; `luck` nudges the odds a little, never decides them. */
@@ -87,7 +88,6 @@ export function init() {
     if (U === "arcane_architect" && u.gl?.length) { u.gl = u.gl.filter(g => g.end > n && g.dim === p.dimension.id && dist(g.q, p.location) < 24); for (const g of u.gl) { fx.el(p.dimension, g.el, "circle", g.q, { s: .8, t: 1.1 }, "skill", .7); if ((n / 20 | 0) % 2 === 0) { const e = around(p, p.dimension, g.q, 10)[0]; if (e) { const c = center(e), o = up(g.q, .6); shoot({ src: p, dim: p.dimension, pos: o, dir: sub(c, o), sp: 1.5, rad: .5, home: .1, el: g.el, life: 14, draw: q => fx.el(p.dimension, g.el, "trail", q, { s: .6 }, "skill", .6), onHit: x => deal(p, x, s.D.pow * s.D.mag * .3, { el: g.el, crit: false }) }); } } } }
   } }, "uq.tick");
 }
-export function gold(s, v) { const g = Math.max(0, Math.round(v * (v > 0 ? s.D.gold : 1))); s.d.gold += g; cnt(s, "earned", g); return g; }
 function eat(s, t, n) { const c = s.d.uq?.id === "predator" ? s.d.uq.c : null; if (!c) return; c.ess = (c.ess ?? 0) + n; touch(s); if (isElite(t) || isBoss(t)) c.leg = short(t.typeId); const el = MOBS[short(t.typeId)]?.el; if (el && chance(.012 * n)) { const k = randomSkill(s, el); if (k) learn(s, k); } }
 // ---------------------------------------------------------------- special ops
 OPS.stance = (C, a) => { C.s.stance = now() + a.t; fx.aura(C.p, ["aura_ring", "guard"], "#e8f4ff", 6, () => (C.s.stance ?? 0) > now(), "skill"); };

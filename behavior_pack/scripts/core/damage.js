@@ -65,7 +65,7 @@ export function hurtPlayer(src, t, v, o = {}) { act = { v, o, src }; hit = false
 const NOSRC = new Set(["void", "suicide", "override", "none", "selfDestruct"]);
 const CAUSEEL = { fire: "fire", fireTick: "fire", lava: "fire", magma: "fire", campfire: "fire", soulCampfire: "fire", lightning: "lightning", freezing: "ice", drowning: "water", wither: "necromancy", magic: "chaos", sonicBoom: "darkness" };
 function incoming(e) {
-  const t = e.hurtEntity, s = sess(t), D = s?.D, a = act, src = a?.src ?? e.damageSource.damagingEntity; if (!D || NOSRC.has(e.damageSource.cause)) return; const n = now(); let v = e.damage, el = a?.o.el ?? CAUSEEL[e.damageSource.cause] ?? "physical", dotd = a?.o.dot;
+  const t = e.hurtEntity, s = sess(t), D = s?.D, a = act, src = a?.src ?? e.damageSource.damagingEntity; if (!D || NOSRC.has(e.damageSource.cause)) return; const n = now(); let v = a && !a.o.dot ? a.v * Math.sqrt(Math.min(1, Math.max(.04, e.damage / Math.max(.5, a.v)))) : e.damage, el = a?.o.el ?? CAUSEEL[e.damageSource.cause] ?? "physical", dotd = a?.o.dot;
   if (!s.d.origin || s.scene) { if (s.scene) e.cancel = true; return; }
   if (e.damageSource.cause === "fall") { if (["angel", "fallen_angel", "fairy", "slime", "spirit"].includes(s.d.race) || s.buffs.some(b => b.fall) || s.form?.id === "dragonification" || (s.nofall ?? 0) > n) { e.cancel = true; return; } v = Math.min(v, 24); }
   const melee = !!src && !a, attack = !!src; const m = src && info(src); if (m && !a) v *= 1 + (m.lv - (MOBS[m.id]?.L ?? 1)) * .03; if (m) v *= 1 + m.lv * .01;
@@ -97,7 +97,7 @@ export function start() {
   world.beforeEvents.entityHurt.subscribe(e => {
     try {
       if (cur !== null) { e.damage = cur; hit = true; return; } hit = true; const t = e.hurtEntity, a = e.damageSource.damagingEntity;
-      if (isPlayer(t)) { if (a && isPlayer(a) && !act && sess(a)?.D && e.damageSource.cause === "entityAttack") { /* player versus player uses the victim's defences */ } incoming(e); return; }
+      if (isPlayer(t)) { if (a && isPlayer(a) && !act && sess(a)?.D && e.damageSource.cause === "entityAttack") { /* player versus player uses the victim's defences */ } incoming(e); hit = !e.cancel; return; }
       if (a && isPlayer(a)) { if (OWN(t) === a.id) { e.cancel = true; return; } meleeOut(e); return; }
       const o = a && OWNP(a); if (o) { credit.set(t.id, { p: o, t: now(), el: "summoning" }); e.damage = Math.max(.05, e.damage * mitig(t)); return; }
       if (e.damageSource.cause !== "void" && info(t)) e.damage *= Math.max(.35, mitig(t)) * (st.inMul(t, "physical"));

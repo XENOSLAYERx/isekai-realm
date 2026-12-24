@@ -281,3 +281,4 @@ tile.isekai:rune_lamp.name=Rune Lamp
 tile.isekai:rune_floor.name=Rune Floor
 tile.isekai:aether_brick.name=Aether Brick
 tile.isekai:void_brick.name=Void Brick
+action.interact.isekai_talk=Talk
