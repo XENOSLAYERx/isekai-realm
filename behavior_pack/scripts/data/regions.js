@@ -5,8 +5,8 @@ export const REGION = {
   grundhal: { n: "Grundhal", t: "The Hall Under Snow", c: "#ff9a4a", race: ["dwarf"], lv: [10, 28], fac: "forge", d: "A mountain with a front door. The forges have not been cold in nine hundred years." },
   rhauka: { n: "Rhauka", t: "The Free Packs", c: "#e8904a", race: ["beastkin", "oni", "werewolf"], lv: [6, 22], fac: "packs", d: "Beastkin, oni and werewolves share one fire. Disputes are settled in the ring, then forgotten over dinner." },
   velzareth: { n: "Velzareth", t: "The Crimson Court", c: "#ff4a6a", race: ["demon", "vampire"], lv: [18, 40], fac: "court", d: "Demon nobles and vampire houses, bound by contracts older than any kingdom. Politeness here is a weapon." },
-  drakhaven: { n: "Drakhaven", t: "The Ember Roost", c: "#ffae3a", race: ["dragonborn"], lv: [24, 48], fac: "scale", d: "Dragonborn tend a living volcano and the eggs that sleep in it. They remember when dragons answered." },
-  morrowmere: { n: "Morrowmere", t: "The Town That Stayed", c: "#8ad0ff", race: ["undead", "skeleton", "fallen_angel"], lv: [14, 34], fac: "stillborn", d: "The plague took everyone in one night. In the morning they got up and opened the shops." },
+  drakhaven: { n: "Drakhaven", t: "The Ember Roost", c: "#ffae3a", race: ["dragonkin"], lv: [24, 48], fac: "scale", d: "Dragonborn tend a living volcano and the eggs that sleep in it. They remember when dragons answered." },
+  morrowmere: { n: "Morrowmere", t: "The Town That Stayed", c: "#8ad0ff", race: ["skeleton", "lich", "fallen_angel"], lv: [14, 34], fac: "stillborn", d: "The plague took everyone in one night. In the morning they got up and opened the shops." },
   oldenreach: { n: "Oldenreach", t: "The Archive in the Sand", c: "#6af0e0", race: ["automaton"], lv: [20, 44], fac: "archive", d: "A civilisation that filed itself away before it could fall. The automatons still keep its hours." },
   aetherreach: { n: "Aetherreach", t: "The Unfallen Isles", c: "#fff2a8", race: ["angel"], lv: [30, 55], fac: "choir", sky: 1, gate: "skywell", d: "Islands that never learned about falling. The Choir keeps its lamps lit for those who left." },
   umbraholt: { n: "Umbraholt", t: "The City Beneath", c: "#c88aff", race: ["dark_elf", "slime"], lv: [16, 36], fac: "umbral", deep: 1, gate: "deepgate", d: "Lantern light, giant mushrooms and an underground river. Nobody here asks what you left upstairs." },
@@ -14,7 +14,7 @@ export const REGION = {
 };
 export const FACTION = {
   crown: { n: "The Crown of Aldermoor", like: ["human"], c: "§6" }, verdant: { n: "The Verdant Circle", like: ["elf", "fairy"], c: "§a" }, forge: { n: "The Forge Clans", like: ["dwarf"], c: "§6" }, packs: { n: "The Free Packs", like: ["beastkin", "oni", "werewolf"], c: "§e" },
-  court: { n: "The Crimson Court", like: ["demon", "vampire"], c: "§c" }, scale: { n: "The Ember Roost", like: ["dragonborn"], c: "§6" }, stillborn: { n: "The Stillborn", like: ["undead", "skeleton", "fallen_angel"], c: "§b" }, archive: { n: "The Archive", like: ["automaton"], c: "§3" },
+  court: { n: "The Crimson Court", like: ["demon", "vampire"], c: "§c" }, scale: { n: "The Ember Roost", like: ["dragonkin"], c: "§6" }, stillborn: { n: "The Stillborn", like: ["skeleton", "lich", "fallen_angel"], c: "§b" }, archive: { n: "The Archive", like: ["automaton"], c: "§3" },
   choir: { n: "The Choir", like: ["angel"], c: "§f" }, umbral: { n: "The Umbral Houses", like: ["dark_elf", "slime"], c: "§5" }, hollow: { n: "The Hollow Court", like: ["spirit", "fairy"], c: "§d" }, guild: { n: "The Adventurers' Guild", like: [], c: "§b" }, veil: { n: "The Veil Inquisition", like: [], c: "§8" },
 };
 /** Which factions resent help given to another. */

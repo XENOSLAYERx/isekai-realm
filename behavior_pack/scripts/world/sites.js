@@ -49,10 +49,10 @@ function cell(cx, cz) {
 }
 // ---- building ----------------------------------------------------------------------------------------------------------
 const PLAYER_BLOCKS = ["bed", "crafting_table", "furnace", "lit_furnace", "blast_furnace", "smoker", "enchanting_table", "anvil", "brewing_stand", "oak_planks", "spruce_planks", "birch_planks", "beacon", "ender_chest", "glass", "torch", "standing_sign", "lectern", "barrel", "white_wool", "bricks", "brick_block"].map(b => "minecraft:" + b);
-let seq = 0; const busy = new Set(); let queue = Promise.resolve();
+let seq = 0; const busy = new Set(); const lanes = new Map(); // one building queue per dimension, so an arrival never waits for a town
 export const building = () => busy.size;
 /** Makes sure a place exists. Resolves true once it is standing. */
-export function raise(s, force) { if (s.up) return Promise.resolve(true); if (s.no && !force) return Promise.resolve(false); if (busy.has(s.k)) return queue.then(() => !!s.up); busy.add(s.k); const run = queue.then(() => build(s, force)).catch(e => { report("raise " + s.t, e); return false; }).finally(() => busy.delete(s.k)); queue = run; return run; }
+export function raise(s, force) { if (s.up) return Promise.resolve(true); if (s.no && !force) return Promise.resolve(false); const L = s.d ?? DIMS.overworld, q = lanes.get(L) ?? Promise.resolve(); if (busy.has(s.k)) return q.then(() => !!s.up); busy.add(s.k); const run = q.then(() => build(s, force)).catch(e => { report("raise " + s.t, e); return false; }).finally(() => busy.delete(s.k)); lanes.set(L, run); return run; }
 export async function hold(id, dim, from, to) {
   // The engine's promise can stay pending when areas overlap one that was just released, so loading is confirmed by asking for the chunks.
   const T = world.tickingAreaManager, okAll = () => { for (let x = from.x; ; x = Math.min(to.x, x + 16)) { for (let z = from.z; ; z = Math.min(to.z, z + 16)) { if (!dim.isChunkLoaded({ x, y: 64, z })) return false; if (z >= to.z) break; } if (x >= to.x) break; } return true; };
