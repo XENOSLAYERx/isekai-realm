@@ -1,0 +1,1168 @@
+{
+ "format_version": "1.10.0",
+ "animations": {
+  "animation.isekai.dragon.walk": {
+   "loop": true,
+   "bones": {
+    "leg0": {
+     "rotation": [
+      "math.cos(query.modified_distance_moved*38.17*0.7)*32*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    },
+    "leg1": {
+     "rotation": [
+      "-math.cos(query.modified_distance_moved*38.17*0.7)*32*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    },
+    "leg2": {
+     "rotation": [
+      "-math.cos(query.modified_distance_moved*38.17*0.7)*32*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    },
+    "leg3": {
+     "rotation": [
+      "math.cos(query.modified_distance_moved*38.17*0.7)*32*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    },
+    "leg0b": {
+     "rotation": [
+      "math.max(0,math.sin(query.modified_distance_moved*38.17*0.7))*34*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    },
+    "leg1b": {
+     "rotation": [
+      "math.max(0,-math.sin(query.modified_distance_moved*38.17*0.7))*34*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    },
+    "leg2b": {
+     "rotation": [
+      "math.max(0,-math.sin(query.modified_distance_moved*38.17*0.7))*34*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    },
+    "leg3b": {
+     "rotation": [
+      "math.max(0,math.sin(query.modified_distance_moved*38.17*0.7))*34*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "animation.isekai.dragon.idle": {
+   "loop": true,
+   "bones": {
+    "body": {
+     "position": [
+      0,
+      "math.sin(query.life_time*90)*0.6",
+      0
+     ]
+    },
+    "neck": {
+     "rotation": [
+      "math.sin(query.life_time*70)*3",
+      "math.sin(query.life_time*30)*5",
+      0
+     ]
+    },
+    "neck1": {
+     "rotation": [
+      "math.sin(query.life_time*70-30)*2.5",
+      "math.sin(query.life_time*30-20)*4",
+      0
+     ]
+    },
+    "neck2": {
+     "rotation": [
+      "math.sin(query.life_time*70-60)*2.5",
+      "math.sin(query.life_time*30-40)*4",
+      0
+     ]
+    },
+    "neck3": {
+     "rotation": [
+      "math.sin(query.life_time*70-90)*2.5",
+      "math.sin(query.life_time*30-60)*4",
+      0
+     ]
+    },
+    "neck4": {
+     "rotation": [
+      "math.sin(query.life_time*70-120)*2.5",
+      "math.sin(query.life_time*30-80)*4",
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      "math.sin(query.life_time*70-60)*3",
+      0,
+      0
+     ]
+    },
+    "jaw": {
+     "rotation": [
+      "3+math.sin(query.life_time*90)*3",
+      0,
+      0
+     ]
+    },
+    "tail0": {
+     "rotation": [
+      "math.sin(query.life_time*60-0)*2",
+      "math.sin(query.life_time*80-0)*6",
+      0
+     ]
+    },
+    "tail1": {
+     "rotation": [
+      "math.sin(query.life_time*60-30)*2",
+      "math.sin(query.life_time*80-38)*8",
+      0
+     ]
+    },
+    "tail2": {
+     "rotation": [
+      "math.sin(query.life_time*60-60)*2",
+      "math.sin(query.life_time*80-76)*10",
+      0
+     ]
+    },
+    "tail3": {
+     "rotation": [
+      "math.sin(query.life_time*60-90)*2",
+      "math.sin(query.life_time*80-114)*12",
+      0
+     ]
+    },
+    "tail4": {
+     "rotation": [
+      "math.sin(query.life_time*60-120)*2",
+      "math.sin(query.life_time*80-152)*14",
+      0
+     ]
+    },
+    "rightWing": {
+     "rotation": [
+      "query.is_on_ground?14:64",
+      "query.is_on_ground?34:0",
+      "math.sin(query.life_time*260)*34*(query.is_on_ground?0.18:1)+(query.is_on_ground?-18:0)"
+     ]
+    },
+    "leftWing": {
+     "rotation": [
+      "query.is_on_ground?14:64",
+      "query.is_on_ground?-34:0",
+      "-math.sin(query.life_time*260)*34*(query.is_on_ground?0.18:1)+(query.is_on_ground?18:0)"
+     ]
+    },
+    "rightWingTip": {
+     "rotation": [
+      0,
+      "query.is_on_ground?66:0",
+      "math.sin(query.life_time*260-60)*30*(query.is_on_ground?0.18:1)"
+     ]
+    },
+    "leftWingTip": {
+     "rotation": [
+      0,
+      "query.is_on_ground?-66:0",
+      "-math.sin(query.life_time*260-60)*30*(query.is_on_ground?0.18:1)"
+     ]
+    }
+   }
+  },
+  "animation.isekai.dragon.attack": {
+   "loop": true,
+   "bones": {
+    "neck": {
+     "rotation": [
+      "variable.attack_time>0?math.sin(variable.attack_time*180)*22:0",
+      0,
+      0
+     ]
+    },
+    "jaw": {
+     "rotation": [
+      "variable.attack_time>0?math.sin(variable.attack_time*180)*34:0",
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "animation.isekai.dragon.breath": {
+   "loop": false,
+   "bones": {
+    "neck": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.7": [
+       -34,
+       0,
+       0
+      ],
+      "0.95": [
+       -38,
+       0,
+       0
+      ],
+      "1.05": [
+       20,
+       -14,
+       0
+      ],
+      "1.6": [
+       20,
+       14,
+       0
+      ],
+      "2.2": [
+       18,
+       -8,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "neck2": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.95": [
+       -14,
+       0,
+       0
+      ],
+      "1.05": [
+       10,
+       -8,
+       0
+      ],
+      "1.6": [
+       10,
+       8,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "head": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.9": [
+       20,
+       0,
+       0
+      ],
+      "1.05": [
+       -8,
+       0,
+       0
+      ],
+      "2.2": [
+       -8,
+       0,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "jaw": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.95": [
+       4,
+       0,
+       0
+      ],
+      "1.05": [
+       40,
+       0,
+       0
+      ],
+      "2.2": [
+       38,
+       0,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 2.6
+  },
+  "animation.isekai.dragon.buffet": {
+   "loop": false,
+   "bones": {
+    "rightWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       0,
+       0,
+       58
+      ],
+      "1.0": [
+       0,
+       -46,
+       -30
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       0,
+       0,
+       -58
+      ],
+      "1.0": [
+       0,
+       46,
+       30
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "body": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -22,
+       0,
+       0
+      ],
+      "1.0": [
+       8,
+       0,
+       0
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.6
+  },
+  "animation.isekai.dragon.tailswipe": {
+   "loop": false,
+   "bones": {
+    "root": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       -40,
+       0
+      ],
+      "1.05": [
+       0,
+       150,
+       0
+      ],
+      "1.5": [
+       0,
+       360,
+       0
+      ]
+     }
+    },
+    "tail0": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail1": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail2": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail3": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail4": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.5
+  },
+  "animation.isekai.dragon.roar": {
+   "loop": false,
+   "bones": {
+    "neck": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.5": [
+       20,
+       0,
+       0
+      ],
+      "0.8": [
+       -40,
+       0,
+       0
+      ],
+      "1.8": [
+       -36,
+       0,
+       0
+      ],
+      "2.2": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "jaw": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.75": [
+       0,
+       0,
+       0
+      ],
+      "0.9": [
+       44,
+       0,
+       0
+      ],
+      "1.8": [
+       40,
+       0,
+       0
+      ],
+      "2.2": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "rightWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       0,
+       48
+      ],
+      "1.8": [
+       0,
+       0,
+       44
+      ],
+      "2.2": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       0,
+       -48
+      ],
+      "1.8": [
+       0,
+       0,
+       -44
+      ],
+      "2.2": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 2.2
+  },
+  "animation.isekai.dragon.stagger": {
+   "loop": false,
+   "bones": {
+    "neck": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.2": [
+       -20,
+       26,
+       0
+      ],
+      "0.8": [
+       34,
+       0,
+       0
+      ],
+      "1.4": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "body": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.2": [
+       0,
+       0,
+       14
+      ],
+      "1.4": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.4
+  },
+  "animation.isekai.dragon.cast": {
+   "loop": false,
+   "bones": {
+    "neck": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.7": [
+       -34,
+       0,
+       0
+      ],
+      "0.95": [
+       -38,
+       0,
+       0
+      ],
+      "1.05": [
+       20,
+       -14,
+       0
+      ],
+      "1.6": [
+       20,
+       14,
+       0
+      ],
+      "2.2": [
+       18,
+       -8,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "neck2": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.95": [
+       -14,
+       0,
+       0
+      ],
+      "1.05": [
+       10,
+       -8,
+       0
+      ],
+      "1.6": [
+       10,
+       8,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "head": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.9": [
+       20,
+       0,
+       0
+      ],
+      "1.05": [
+       -8,
+       0,
+       0
+      ],
+      "2.2": [
+       -8,
+       0,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "jaw": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.95": [
+       4,
+       0,
+       0
+      ],
+      "1.05": [
+       40,
+       0,
+       0
+      ],
+      "2.2": [
+       38,
+       0,
+       0
+      ],
+      "2.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 2.6
+  },
+  "animation.isekai.dragon.slam": {
+   "loop": false,
+   "bones": {
+    "rightWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       0,
+       0,
+       58
+      ],
+      "1.0": [
+       0,
+       -46,
+       -30
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       0,
+       0,
+       -58
+      ],
+      "1.0": [
+       0,
+       46,
+       30
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "body": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -22,
+       0,
+       0
+      ],
+      "1.0": [
+       8,
+       0,
+       0
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.6
+  },
+  "animation.isekai.dragon.lunge": {
+   "loop": false,
+   "bones": {
+    "rightWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       0,
+       0,
+       58
+      ],
+      "1.0": [
+       0,
+       -46,
+       -30
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftWing": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       0,
+       0,
+       -58
+      ],
+      "1.0": [
+       0,
+       46,
+       30
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "body": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -22,
+       0,
+       0
+      ],
+      "1.0": [
+       8,
+       0,
+       0
+      ],
+      "1.6": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.6
+  },
+  "animation.isekai.dragon.swing": {
+   "loop": false,
+   "bones": {
+    "root": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       -40,
+       0
+      ],
+      "1.05": [
+       0,
+       150,
+       0
+      ],
+      "1.5": [
+       0,
+       360,
+       0
+      ]
+     }
+    },
+    "tail0": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail1": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail2": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail3": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "tail4": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.8": [
+       0,
+       14,
+       0
+      ],
+      "1.05": [
+       0,
+       -20,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.5
+  }
+ }
+}

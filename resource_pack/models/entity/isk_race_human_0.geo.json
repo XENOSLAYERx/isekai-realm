@@ -1,0 +1,128 @@
+{
+ "format_version": "1.16.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.isekai.race_human_0",
+    "texture_width": 32,
+    "texture_height": 32,
+    "visible_bounds_width": 5,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "root",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "waist",
+     "pivot": [
+      0.0,
+      12.0,
+      0.0
+     ],
+     "parent": "root"
+    },
+    {
+     "name": "body",
+     "pivot": [
+      0.0,
+      24.0,
+      0.0
+     ],
+     "parent": "waist",
+     "cubes": [
+      {
+       "origin": [
+        0.0,
+        20.0,
+        0.0
+       ],
+       "size": [
+        0.01,
+        0.01,
+        0.01
+       ],
+       "uv": {
+        "west": {
+         "uv": [
+          1,
+          1
+         ],
+         "uv_size": [
+          0.02,
+          0.02
+         ]
+        },
+        "east": {
+         "uv": [
+          1.02,
+          1
+         ],
+         "uv_size": [
+          -0.02,
+          0.02
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "head",
+     "pivot": [
+      0.0,
+      24.0,
+      0.0
+     ],
+     "parent": "body"
+    },
+    {
+     "name": "rightArm",
+     "pivot": [
+      -5.0,
+      22.0,
+      0.0
+     ],
+     "parent": "body"
+    },
+    {
+     "name": "leftArm",
+     "pivot": [
+      5.0,
+      22.0,
+      0.0
+     ],
+     "parent": "body"
+    },
+    {
+     "name": "rightLeg",
+     "pivot": [
+      -1.9,
+      12.0,
+      0.0
+     ],
+     "parent": "root"
+    },
+    {
+     "name": "leftLeg",
+     "pivot": [
+      1.9,
+      12.0,
+      0.0
+     ],
+     "parent": "root"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "format_version": "1.10.0",
+ "particle_effect": {
+  "description": {
+   "identifier": "isekai:uq_great_sage",
+   "basic_render_parameters": {
+    "material": "particles_add",
+    "texture": "textures/particle/isk_unique"
+   }
+  },
+  "components": {
+   "minecraft:emitter_rate_instant": {
+    "num_particles": 1
+   },
+   "minecraft:emitter_lifetime_once": {
+    "active_time": 0.05
+   },
+   "minecraft:emitter_shape_point": {
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ]
+   },
+   "minecraft:particle_lifetime_expression": {
+    "max_lifetime": "variable.t"
+   },
+   "minecraft:particle_initial_speed": "0",
+   "minecraft:particle_appearance_billboard": {
+    "size": [
+     "variable.s*0.9",
+     "variable.s*0.9*math.min(1,(variable.particle_age/variable.particle_lifetime)*8)*(math.abs((variable.particle_age/variable.particle_lifetime)-0.5)<0.04?0.1:1)"
+    ],
+    "facing_camera_mode": "lookat_xyz",
+    "uv": {
+     "texture_width": 256,
+     "texture_height": 256,
+     "uv": [
+      0,
+      128
+     ],
+     "uv_size": [
+      64,
+      64
+     ]
+    }
+   },
+   "minecraft:particle_appearance_tinting": {
+    "color": [
+     1,
+     1,
+     1,
+     "math.clamp(math.min((variable.particle_age/variable.particle_lifetime)*6,(1-(variable.particle_age/variable.particle_lifetime))*4),0,1)"
+    ]
+   }
+  }
+ }
+}

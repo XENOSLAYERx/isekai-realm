@@ -1,0 +1,209 @@
+{
+ "format_version": "1.8.0",
+ "render_controllers": {
+  "controller.render.isekai.race": {
+   "arrays": {
+    "geometries": {
+     "Array.geo": [
+      "Geometry.race_human_0",
+      "Geometry.race_human_1",
+      "Geometry.race_human_2",
+      "Geometry.race_elf_0",
+      "Geometry.race_elf_1",
+      "Geometry.race_elf_2",
+      "Geometry.race_dark_elf_0",
+      "Geometry.race_dark_elf_1",
+      "Geometry.race_dark_elf_2",
+      "Geometry.race_dwarf_0",
+      "Geometry.race_dwarf_1",
+      "Geometry.race_dwarf_2",
+      "Geometry.race_beastkin_0",
+      "Geometry.race_beastkin_1",
+      "Geometry.race_beastkin_2",
+      "Geometry.race_demon_0",
+      "Geometry.race_demon_1",
+      "Geometry.race_demon_2",
+      "Geometry.race_vampire_0",
+      "Geometry.race_vampire_1",
+      "Geometry.race_vampire_2",
+      "Geometry.race_oni_0",
+      "Geometry.race_oni_1",
+      "Geometry.race_oni_2",
+      "Geometry.race_dragonkin_0",
+      "Geometry.race_dragonkin_1",
+      "Geometry.race_dragonkin_2",
+      "Geometry.race_slime_0",
+      "Geometry.race_slime_1",
+      "Geometry.race_slime_2",
+      "Geometry.race_angel_0",
+      "Geometry.race_angel_1",
+      "Geometry.race_angel_2",
+      "Geometry.race_fallen_angel_0",
+      "Geometry.race_fallen_angel_1",
+      "Geometry.race_fallen_angel_2",
+      "Geometry.race_spirit_0",
+      "Geometry.race_spirit_1",
+      "Geometry.race_spirit_2",
+      "Geometry.race_skeleton_0",
+      "Geometry.race_skeleton_1",
+      "Geometry.race_skeleton_2",
+      "Geometry.race_lich_0",
+      "Geometry.race_lich_1",
+      "Geometry.race_lich_2",
+      "Geometry.race_fairy_0",
+      "Geometry.race_fairy_1",
+      "Geometry.race_fairy_2",
+      "Geometry.race_werewolf_0",
+      "Geometry.race_werewolf_1",
+      "Geometry.race_werewolf_2",
+      "Geometry.race_automaton_0",
+      "Geometry.race_automaton_1",
+      "Geometry.race_automaton_2"
+     ]
+    },
+    "textures": {
+     "Array.tex": [
+      "Texture.race_human_0",
+      "Texture.race_human_1",
+      "Texture.race_human_2",
+      "Texture.race_elf_0",
+      "Texture.race_elf_1",
+      "Texture.race_elf_2",
+      "Texture.race_dark_elf_0",
+      "Texture.race_dark_elf_1",
+      "Texture.race_dark_elf_2",
+      "Texture.race_dwarf_0",
+      "Texture.race_dwarf_1",
+      "Texture.race_dwarf_2",
+      "Texture.race_beastkin_0",
+      "Texture.race_beastkin_1",
+      "Texture.race_beastkin_2",
+      "Texture.race_demon_0",
+      "Texture.race_demon_1",
+      "Texture.race_demon_2",
+      "Texture.race_vampire_0",
+      "Texture.race_vampire_1",
+      "Texture.race_vampire_2",
+      "Texture.race_oni_0",
+      "Texture.race_oni_1",
+      "Texture.race_oni_2",
+      "Texture.race_dragonkin_0",
+      "Texture.race_dragonkin_1",
+      "Texture.race_dragonkin_2",
+      "Texture.race_slime_0",
+      "Texture.race_slime_1",
+      "Texture.race_slime_2",
+      "Texture.race_angel_0",
+      "Texture.race_angel_1",
+      "Texture.race_angel_2",
+      "Texture.race_fallen_angel_0",
+      "Texture.race_fallen_angel_1",
+      "Texture.race_fallen_angel_2",
+      "Texture.race_spirit_0",
+      "Texture.race_spirit_1",
+      "Texture.race_spirit_2",
+      "Texture.race_skeleton_0",
+      "Texture.race_skeleton_1",
+      "Texture.race_skeleton_2",
+      "Texture.race_lich_0",
+      "Texture.race_lich_1",
+      "Texture.race_lich_2",
+      "Texture.race_fairy_0",
+      "Texture.race_fairy_1",
+      "Texture.race_fairy_2",
+      "Texture.race_werewolf_0",
+      "Texture.race_werewolf_1",
+      "Texture.race_werewolf_2",
+      "Texture.race_automaton_0",
+      "Texture.race_automaton_1",
+      "Texture.race_automaton_2"
+     ]
+    },
+    "materials": {
+     "Array.mat": [
+      "Material.isk_parts",
+      "Material.isk_glass"
+     ]
+    }
+   },
+   "geometry": "Array.geo[query.property('isekai:look')-1]",
+   "materials": [
+    {
+     "*": "Array.mat[(math.floor((query.property('isekai:look')-1)/3) == 9 || math.floor((query.property('isekai:look')-1)/3) == 12 || math.floor((query.property('isekai:look')-1)/3) == 15)]"
+    }
+   ],
+   "textures": [
+    "Array.tex[query.property('isekai:look')-1]"
+   ]
+  },
+  "controller.render.isekai.form": {
+   "arrays": {
+    "geometries": {
+     "Array.geo": [
+      "Geometry.form_heros_radiance",
+      "Geometry.form_sylvan_avatar",
+      "Geometry.form_eclipse_blade",
+      "Geometry.form_titan_forge",
+      "Geometry.form_beast_king",
+      "Geometry.form_demon_awakening",
+      "Geometry.form_true_vampire",
+      "Geometry.form_oni_rage",
+      "Geometry.form_dragonification",
+      "Geometry.form_slime_sovereign",
+      "Geometry.form_angelic_ascension",
+      "Geometry.form_fallen_descent",
+      "Geometry.form_spirit_avatar",
+      "Geometry.form_bone_emperor",
+      "Geometry.form_lich_ascendant",
+      "Geometry.form_fairy_queen",
+      "Geometry.form_lunar_beast",
+      "Geometry.form_overdrive",
+      "Geometry.form_berserker",
+      "Geometry.form_elemental_manifestation",
+      "Geometry.form_ultimate_awakening"
+     ]
+    },
+    "textures": {
+     "Array.tex": [
+      "Texture.form_heros_radiance",
+      "Texture.form_sylvan_avatar",
+      "Texture.form_eclipse_blade",
+      "Texture.form_titan_forge",
+      "Texture.form_beast_king",
+      "Texture.form_demon_awakening",
+      "Texture.form_true_vampire",
+      "Texture.form_oni_rage",
+      "Texture.form_dragonification",
+      "Texture.form_slime_sovereign",
+      "Texture.form_angelic_ascension",
+      "Texture.form_fallen_descent",
+      "Texture.form_spirit_avatar",
+      "Texture.form_bone_emperor",
+      "Texture.form_lich_ascendant",
+      "Texture.form_fairy_queen",
+      "Texture.form_lunar_beast",
+      "Texture.form_overdrive",
+      "Texture.form_berserker",
+      "Texture.form_elemental_manifestation",
+      "Texture.form_ultimate_awakening"
+     ]
+    },
+    "materials": {
+     "Array.mat": [
+      "Material.isk_parts",
+      "Material.isk_glass"
+     ]
+    }
+   },
+   "geometry": "Array.geo[query.property('isekai:form')-1]",
+   "materials": [
+    {
+     "*": "Array.mat[(query.property('isekai:form') == 1 || query.property('isekai:form') == 10 || query.property('isekai:form') == 13 || query.property('isekai:form') == 16 || query.property('isekai:form') == 19 || query.property('isekai:form') == 20 || query.property('isekai:form') == 21 || query.property('isekai:form') == 7)]"
+    }
+   ],
+   "textures": [
+    "Array.tex[query.property('isekai:form')-1]"
+   ]
+  }
+ }
+}

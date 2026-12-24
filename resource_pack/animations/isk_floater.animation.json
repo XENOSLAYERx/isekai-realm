@@ -1,0 +1,619 @@
+{
+ "format_version": "1.10.0",
+ "animations": {
+  "animation.isekai.floater.walk": {
+   "loop": true,
+   "bones": {
+    "body": {
+     "rotation": [
+      "12*math.min(query.modified_move_speed,1.2)",
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "animation.isekai.floater.idle": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "position": [
+      0,
+      "2+math.sin(query.life_time*120)*1.6",
+      0
+     ]
+    },
+    "orbit": {
+     "rotation": [
+      0,
+      "query.life_time*110",
+      0
+     ]
+    },
+    "ring0": {
+     "rotation": [
+      0,
+      "query.life_time*60",
+      0
+     ]
+    },
+    "ring1": {
+     "rotation": [
+      0,
+      "-query.life_time*42",
+      0
+     ]
+    },
+    "skirt": {
+     "rotation": [
+      "math.sin(query.life_time*130)*6",
+      0,
+      "math.sin(query.life_time*90)*4"
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      "math.sin(query.life_time*120)*7",
+      0,
+      0
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      "math.sin(query.life_time*120+60)*7",
+      0,
+      0
+     ]
+    },
+    "tent0": {
+     "rotation": [
+      "math.sin(query.life_time*140+0)*13",
+      0,
+      "math.cos(query.life_time*120+0)*13"
+     ]
+    },
+    "tent1": {
+     "rotation": [
+      "math.sin(query.life_time*140+70)*13",
+      0,
+      "math.cos(query.life_time*120+70)*13"
+     ]
+    },
+    "tent2": {
+     "rotation": [
+      "math.sin(query.life_time*140+140)*13",
+      0,
+      "math.cos(query.life_time*120+140)*13"
+     ]
+    },
+    "tent3": {
+     "rotation": [
+      "math.sin(query.life_time*140+210)*13",
+      0,
+      "math.cos(query.life_time*120+210)*13"
+     ]
+    },
+    "tent4": {
+     "rotation": [
+      "math.sin(query.life_time*140+280)*13",
+      0,
+      "math.cos(query.life_time*120+280)*13"
+     ]
+    },
+    "tent5": {
+     "rotation": [
+      "math.sin(query.life_time*140+350)*13",
+      0,
+      "math.cos(query.life_time*120+350)*13"
+     ]
+    },
+    "stalk0": {
+     "rotation": [
+      "math.sin(query.life_time*100+0)*9",
+      0,
+      "math.cos(query.life_time*90+0)*9"
+     ]
+    },
+    "stalk1": {
+     "rotation": [
+      "math.sin(query.life_time*100+60)*9",
+      0,
+      "math.cos(query.life_time*90+60)*9"
+     ]
+    },
+    "stalk2": {
+     "rotation": [
+      "math.sin(query.life_time*100+120)*9",
+      0,
+      "math.cos(query.life_time*90+120)*9"
+     ]
+    },
+    "stalk3": {
+     "rotation": [
+      "math.sin(query.life_time*100+180)*9",
+      0,
+      "math.cos(query.life_time*90+180)*9"
+     ]
+    },
+    "stalk4": {
+     "rotation": [
+      "math.sin(query.life_time*100+240)*9",
+      0,
+      "math.cos(query.life_time*90+240)*9"
+     ]
+    }
+   }
+  },
+  "animation.isekai.floater.attack": {
+   "loop": true,
+   "bones": {
+    "body": {
+     "rotation": [
+      "variable.attack_time>0?math.sin(variable.attack_time*180)*24:0",
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      "variable.attack_time>0?-math.sin(variable.attack_time*180)*4:0"
+     ]
+    }
+   }
+  },
+  "animation.isekai.floater.cast": {
+   "loop": false,
+   "bones": {
+    "body": {
+     "scale": {
+      "0.0": [
+       1,
+       1,
+       1
+      ],
+      "0.85": [
+       0.84,
+       0.84,
+       0.84
+      ],
+      "1.0": [
+       1.24,
+       1.24,
+       1.24
+      ],
+      "1.5": [
+       1,
+       1,
+       1
+      ]
+     },
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -14,
+       0,
+       0
+      ],
+      "1.0": [
+       10,
+       0,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       -20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.5
+  },
+  "animation.isekai.floater.roar": {
+   "loop": false,
+   "bones": {
+    "body": {
+     "scale": {
+      "0.0": [
+       1,
+       1,
+       1
+      ],
+      "0.6": [
+       0.8,
+       0.8,
+       0.8
+      ],
+      "0.8": [
+       1.3,
+       1.3,
+       1.3
+      ],
+      "1.5": [
+       1.2,
+       1.2,
+       1.2
+      ],
+      "2.0": [
+       1,
+       1,
+       1
+      ]
+     },
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "2.0": [
+       0,
+       360,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 2
+  },
+  "animation.isekai.floater.stagger": {
+   "loop": false,
+   "bones": {
+    "body": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.2": [
+       -30,
+       0,
+       24
+      ],
+      "0.7": [
+       18,
+       0,
+       -10
+      ],
+      "1.2": [
+       0,
+       0,
+       0
+      ]
+     },
+     "position": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.4": [
+       0,
+       -4,
+       0
+      ],
+      "1.2": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.2
+  },
+  "animation.isekai.floater.slam": {
+   "loop": false,
+   "bones": {
+    "body": {
+     "scale": {
+      "0.0": [
+       1,
+       1,
+       1
+      ],
+      "0.85": [
+       0.84,
+       0.84,
+       0.84
+      ],
+      "1.0": [
+       1.24,
+       1.24,
+       1.24
+      ],
+      "1.5": [
+       1,
+       1,
+       1
+      ]
+     },
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -14,
+       0,
+       0
+      ],
+      "1.0": [
+       10,
+       0,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       -20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.5
+  },
+  "animation.isekai.floater.lunge": {
+   "loop": false,
+   "bones": {
+    "body": {
+     "scale": {
+      "0.0": [
+       1,
+       1,
+       1
+      ],
+      "0.85": [
+       0.84,
+       0.84,
+       0.84
+      ],
+      "1.0": [
+       1.24,
+       1.24,
+       1.24
+      ],
+      "1.5": [
+       1,
+       1,
+       1
+      ]
+     },
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -14,
+       0,
+       0
+      ],
+      "1.0": [
+       10,
+       0,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       -20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.5
+  },
+  "animation.isekai.floater.swing": {
+   "loop": false,
+   "bones": {
+    "body": {
+     "scale": {
+      "0.0": [
+       1,
+       1,
+       1
+      ],
+      "0.85": [
+       0.84,
+       0.84,
+       0.84
+      ],
+      "1.0": [
+       1.24,
+       1.24,
+       1.24
+      ],
+      "1.5": [
+       1,
+       1,
+       1
+      ]
+     },
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -14,
+       0,
+       0
+      ],
+      "1.0": [
+       10,
+       0,
+       0
+      ],
+      "1.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.85": [
+       -70,
+       0,
+       -20
+      ],
+      "1.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "animation_length": 1.5
+  }
+ }
+}
