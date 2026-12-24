@@ -109,6 +109,8 @@ def glyphs():
             put(0x30+b*5+f, im)
     for i, (x, r) in enumerate(((22, 1), (0, -1))):   # bar end caps
         im = Image.new('RGBA', (32, 32), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.polygon([(31, 9), (26, 12), (26, 19), (31, 22)] if r > 0 else [(0, 9), (5, 12), (5, 19), (0, 22)], fill=(200, 176, 120, 255)); put(0x4a+i, im)
+    for i in range(8):   # compass arrows, clockwise from straight ahead
+        im = Image.new('RGBA', (128, 128), (0, 0, 0, 0)); d = ImageDraw.Draw(im); P = [(64, 10), (108, 74), (80, 74), (80, 116), (48, 116), (48, 74), (20, 74)]; d.polygon(P, fill=(255, 224, 138, 255), outline=(40, 26, 10, 255)); d.line(P+[P[0]], fill=(40, 26, 10, 255), width=8); put(0x70+i, im.rotate(-45*i, resample=Image.BICUBIC).resize((32, 32), Image.LANCZOS))
     save(sh, RP+'/font/glyph_E1.png')
 MENU = dict(status=('status', '#8ad0ff'), race=('race', '#e88ad0'), origin=('origin', '#ffd86a'), skills=('skills', '#7ae0b0'), magic=('magic', '#b08aff'), equipment=('equip', '#e8b06a'), quests=('quests', '#ffe08a'), guild=('guild', '#ff9a5a'), titles=('titles', '#ffd24a'), bestiary=('bestiary', '#a0e070'), settings=('settings', '#b8c0d0'), map=('map', '#6ad0e0'), party=('party', '#8af0a0'), shop=('shop', '#ffc83a'), forge=('forge', '#ff7a4a'), back=('back', '#a8a0b8'), waystone=('waystone', '#8a9aff'), exam=('exam', '#ff6a6a'), lock=('lock', '#8a8498'), quest=('quest', '#ffd84a'), talk=('talk', '#8ae0ff'), heart=('heart', '#ff5a6a'), coin=('coin', '#ffc83a'), awake=('awake', '#e08aff'), boss=('skull', '#ff5a4a'), shield=('shield', '#8ad8ff'))
 RANKS = [('F', '#8a8490'), ('E', '#a08a6a'), ('D', '#c0885a'), ('C', '#a8b4c4'), ('B', '#d8b04a'), ('A', '#4ac0e8'), ('S', '#c06aff'), ('SS', '#ff5a7a'), ('SSS', '#ffe88a')]

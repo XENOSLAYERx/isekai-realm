@@ -41,7 +41,7 @@ function gates(s) {
 // ---- compass --------------------------------------------------------------------------------------------------------------
 const ARW = ["^", "/^", ">", "\\v", "v", "v/", "<", "^\\"];
 /** Direction words read better on small screens than exact angles. */
-export function heading(p, to) { const l = p.location, d = Math.hypot(to.x - l.x, to.z - l.z), a = Math.atan2(-(to.x - l.x), to.z - l.z) * 180 / Math.PI - p.getRotation().y, k = Math.round(((a % 360) + 360) % 360 / 45) % 8; return { d, k, t: ["ahead", "ahead-right", "right", "behind-right", "behind", "behind-left", "left", "ahead-left"][k], g: String.fromCharCode(0xe160 + k), a: ARW[k] }; }
+export function heading(p, to) { const l = p.location, d = Math.hypot(to.x - l.x, to.z - l.z), a = Math.atan2(-(to.x - l.x), to.z - l.z) * 180 / Math.PI - p.getRotation().y, k = Math.round(((a % 360) + 360) % 360 / 45) % 8; return { d, k, t: ["ahead", "ahead-right", "right", "behind-right", "behind", "behind-left", "left", "ahead-left"][k], g: String.fromCharCode(0xe170 + k), a: ARW[k] }; }
 export function target(s) { if (s.d.track?.p) return s.d.track; if (uq(s, "world_walker")) { const n = nearest(s.p, x => !s.d.flags["at_" + x.k]); if (n) return { n: "Undiscovered: " + (placeOf(n.s.t)?.n ?? "?"), p: centre(n.s), d: n.s.d ?? DIMS.overworld }; } return null; }
 export const track = (s, x, label) => { const c = centre(x); s.d.track = { n: label ?? nameAt(x), p: { x: c.x, y: c.y, z: c.z }, d: x.d ?? DIMS.overworld, k: x.k }; touch(s); };
 export const untrack = s => { s.d.track = null; touch(s); };

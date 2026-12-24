@@ -13,7 +13,7 @@ import { all, has, sess } from "../core/state.js";
 import { worldDoc } from "../core/store.js";
 import { emit } from "../core/bus.js";
 const HEAVY = new Set(["roar", "ritual"]); const tok = new Map();   // target id -> [until, ...] limits simultaneous wind-ups on one player
-const diff = () => [.7, 1, 1.35][worldDoc().cfg.diff ?? 1] ?? 1;
+const diff = () => Math.min(2, Math.max(.5, Number(worldDoc().cfg.diff ?? 1) || 1));
 export function hit(m, t, d, a, from) { if (!alive(t)) return; const D = MOBS[m.id], v = D.dmg * d * (1 + (m.lv - D.L) * .03) * (isPlayer(t) ? diff() * .85 / (1 + D.L * .02) : 1.2) * st.outMul(m.e) * (st.get(m.e, "blind") && chance(.45) ? 0 : 1); if (v <= 0) return; if (isPlayer(t)) { if (hurtPlayer(m.e, t, v, { el: a.el ?? "physical", push: a.push ?? (a.s === "nova" || a.s === "charge" ? .7 : .25), up: a.s === "nova" || a.s === "leap" ? .35 : .1, from, dot: a.dot }) && a.st) st.apply(t, a.st, 70, m.e); } else deal(m.e, t, v, { el: a.el, push: .3, from }); }
 const targets = (m, pos, r) => around(m.e, m.e.dimension, pos, r); const E = a => a.el ?? "earth"; const TCOL = a => a.el ? mix(fx.EL[a.el]) : fx.TC; const mix = c => { const n = parseInt(c.slice(1), 16), r = Math.min(255, (n >> 16) * .5 + 128), g = (n >> 8 & 255) * .5, b = (n & 255) * .5; return "#" + ((1 << 24) + (Math.round(r) << 16) + (Math.round(g) << 8) + Math.round(b)).toString(16).slice(1); };
 /** Pick the creature's quarry: whoever last hurt it, else the closest visible foe. */

@@ -2,6 +2,7 @@
 import { bar, clamp, dist, every, hpOf, now, num, roman } from "../core/util.js";
 import { SK } from "../data/skills.js"; import { MOBS } from "../data/gen_mobs.js"; import { FORM } from "../data/races.js";
 import { all } from "../core/state.js"; import { xpNeed, maxHp } from "../core/stats.js"; import { ehp, info } from "../core/damage.js"; import * as st from "../core/status.js"; import { cdLeft, price } from "../skills/skills.js"; import { busy } from "./forms.js";
+import { heading, target } from "../world/travel.js"; import { diag } from "./menus.js";
 const G = n => String.fromCharCode(0xe100 + n), ELS = ["fire", "water", "wind", "earth", "lightning", "ice", "light", "darkness", "space", "gravity", "time", "healing", "summoning", "necromancy", "blood", "spirit", "chaos", "physical"];
 export const elG = (e, dim) => G((dim ? 0x50 : 0) + Math.max(0, ELS.indexOf(e))); export const IC = { mana: G(0x12), stam: G(0x13), heart: G(0x14), shield: G(0x15), coin: G(0x16), awake: G(0x17), skull: G(0x18), quest: G(0x19), talk: G(0x1a), lock: G(0x1b), party: G(0x1c), guild: G(0x1d) };
 /** b: 0 mana 1 stamina 2 health 3 awakening 4 experience */
@@ -15,6 +16,7 @@ export function render(s) {
   const sl = [], off = p.isSneaking ? 4 : 0, id = p.getComponent("minecraft:equippable")?.getEquipment("Mainhand")?.typeId ?? ""; for (let i = 0; i < 4; i++) { const k = SK[s.d.slots[i + off]]; if (!k) { sl.push("§8" + (i + 1 + off) + "-"); continue; } const c = cdLeft(s, k.id), poor = price(s, k).mp > s.mp, held = id === "isekai:sigil_" + (i + 1); sl.push((held ? "§e>" : "") + elG(k.el, c > 0 || poor) + (c > 0 ? `§7${c > 200 ? Math.ceil(c / 20) : (c / 20).toFixed(1)}` : held && U >= 1 ? `§f${k.n}` : "")); }
   if (U >= 2 || n - s.combat < 300 || id.startsWith("isekai:sigil") || p.isSneaking) L.push(sl.join(" "));
   if (U >= 2) { const b = s.buffs.filter(x => !x.quiet).slice(-3).map(x => `§a${x.n} §7${Math.ceil((x.until - n) / 20)}s`); const me = st.list(p).map(k => st.NAMES[k]); if (b.length || me.length) L.push([...me, ...b].join(" §8| ")); if (n - (s.xpT ?? -99) < 50 && !shown) L.push(`§a+${num(s.xpG)} XP §8${gbar(s.d.xp / xpNeed(s.d.lvl), 5, 4)} §7${s.gG && n - s.gS < 50 ? IC.coin + "§6+" + num(s.gG) : ""}`); }
+  const w = target(s); if (w?.p && U >= 1 && (w.d ?? "minecraft:overworld") === p.dimension.id) { const h = heading(p, w.p); L.push(`${IC.quest}§f${h.g} §7${w.n} §b${Math.round(h.d)}m`); } if (s.d.set.diag) L.push(diag(s));
   return L.join("\n");
 }
 export function start() { every(4, () => { const n = now(); for (const s of all()) { const p = s.p; if (!p.isValid || !s.d.origin || !s.D || s.scene || busy(p)) continue; const t = render(s); if (t !== s.hudT || n - (s.hudN ?? 0) > 30) { s.hudT = t; s.hudN = n; p.onScreenDisplay.setActionBar(t); } } }, "hud"); }
