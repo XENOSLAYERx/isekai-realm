@@ -41,7 +41,7 @@ EV = set(re.findall(r'"(isekai:[a-z_0-9]+)"', ''.join(open(f).read() for f in gl
 for i in set(re.findall(r'"isekai:([a-z_0-9]+)"', A)): need(f'isekai:{i}' in IT | BL | ENT | P | ST | EV or i.endswith('_') or i in ('spirit_domain', 'threshold', 'npc', 'set_v', 'sigil'), 'script id', i)
 for f in glob.glob(BP+'/recipes/**/*.json', recursive=True):
     for i in re.findall(r'isekai:[a-z_0-9]+', json.dumps({k: v for k, v in list(J(f).values())[1].items() if k != 'description'})): need(i in IT | BL, 'recipe item', os.path.basename(f), i)
-for i in set(re.findall(r'\bi: "(m_[a-z]+|el_[a-z]+)"', A)): need(os.path.exists(f'{RP}/textures/ui/isekai/{i}.png'), 'ui icon', i)
+for i in set(re.findall(r'"(m_[a-z]+)"', A)): need(os.path.exists(f'{RP}/textures/ui/isekai/{i}.png'), 'ui icon', i)
 FG = {J(f)['minecraft:fog_settings']['description']['identifier'] for f in glob.glob(RP+'/fogs/*.json')}
 need('action.interact.isekai_talk' in L, 'lang', 'interact')
 print(f'particles {len(P)} sounds {len(S)} animations {len(AN)} geometry {len(GEO)} items {len(IT)} blocks {len(BL)} entities {len(ENT)} fogs {len(FG)} strings {len(L)}'); print('\n'.join(sorted(bad)[:60]) or 'all references resolve'); sys.exit(1 if bad else 0)

@@ -146,7 +146,6 @@
      "can_teleport": false
     },
     "minecraft:home": {
-     "restriction_radius": 9999,
      "restriction_type": "none"
     }
    }

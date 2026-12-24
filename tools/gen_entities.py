@@ -86,7 +86,7 @@ def npc_entity(id, title, box):
     c['minecraft:interact'] = {'interactions': [{'on_interact': {'filters': {'all_of': [F('is_family', 'player', 'other')]}}, 'interact_text': 'action.interact.isekai_talk', 'swing': False}]}
     if fighter: c['minecraft:attack'] = {'damage': 9}; c['minecraft:behavior.nearest_attackable_target'] = tgt(2, 'monster', dist=14); c['minecraft:behavior.melee_box_attack'] = {'priority': 3, 'speed_multiplier': 1.2, 'track_target': True}
     c['minecraft:nameable'] = {'always_show': True, 'allow_name_tag_renaming': False}
-    g = {'isekai:gone': {'minecraft:instant_despawn': {'remove_child_entities': False}}, 'isekai:follow': {'minecraft:tameable': {'probability': 0., 'tame_items': []}, 'minecraft:is_tamed': {}, 'minecraft:behavior.follow_owner': {'priority': 1, 'speed_multiplier': 1.15, 'start_distance': 5, 'stop_distance': 2.5, 'can_teleport': False}, 'minecraft:home': {'restriction_radius': 9999, 'restriction_type': 'none'}}}
+    g = {'isekai:gone': {'minecraft:instant_despawn': {'remove_child_entities': False}}, 'isekai:follow': {'minecraft:tameable': {'probability': 0., 'tame_items': []}, 'minecraft:is_tamed': {}, 'minecraft:behavior.follow_owner': {'priority': 1, 'speed_multiplier': 1.15, 'start_distance': 5, 'stop_distance': 2.5, 'can_teleport': False}, 'minecraft:home': {'restriction_type': 'none'}}}
     ev = {'isekai:despawn': {'add': {'component_groups': ['isekai:gone']}}, 'isekai:follow': {'add': {'component_groups': ['isekai:follow']}}, 'isekai:unfollow': {'remove': {'component_groups': ['isekai:follow']}}}
     entity(id, c, g, ev)
 def client(id, rig, scale, mat, variants=1, egg=('#5a4a3a', '#d8b070'), boss=False):

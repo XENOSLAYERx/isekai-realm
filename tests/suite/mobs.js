@@ -3,7 +3,7 @@ import { MOBS } from "../data/gen_mobs.js"; import { begin } from "../entities/a
 import { check, heal, hp, kill, log, mob, run, sim, wait } from "./h.js"; import { mobs } from "../core/damage.js";
 const hurt = new Map(); on("hurt", (s, src, v) => { hurt.set(s.id, (hurt.get(s.id) ?? 0) + v); });
 export default (part, of) => async () => {
-  const L = Object.keys(MOBS).filter(k => !MOBS[k].ally).filter((_, i) => i % of === part), lanes = 5, Q = [...L]; let hits = 0, n = 0; const S = []; for (let i = 0; i < lanes; i++) S.push(await sim(`Tgt${part}_${i}`, { lvl: 90, at: { x: .5 + i * 90, y: -60, z: .5 } }));
+  const L = Object.keys(MOBS).filter(k => !MOBS[k].ally).filter((_, i) => i % of === part), lanes = 5, Q = [...L]; let hits = 0, n = 0; const S = []; for (let i = 0; i < lanes; i++) S.push(await sim(`Tgt${part}_${i}`, { lvl: 90, origin: "summoned", at: { x: .5 + i * 90, y: -60, z: .5 } }));
   await run("mobs" + part, [["all", async () => { await Promise.all(S.map(async ({ p, s, at }) => {
     while (Q.length) {
       const id = Q.shift(), D = MOBS[id]; s.d.lvl = D.L; s.d.st = { str: D.L, agi: 0, vit: D.L, int: 0, wis: 0, luk: 0 }; compute(s); await wait(4); let worst = 0, wa = ''; for (const [i, a] of D.acts.entries()) {

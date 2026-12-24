@@ -32,7 +32,7 @@ export function allow(v, cat, cost, d2) {
   v.used += cost; M.sent++; const fade = d2 > 400 ? .6 : 1; return clamp(T.q * k * fade * M.scale, .12, 1);
 }
 export function start() {
-  system.runInterval(() => { const t = Date.now(), d = t - last; last = t; acc += d; n++; if (d > worst) worst = d; for (const v of V.values()) { v.used = Math.max(0, v.used - (v.set.mode === "auto" ? TIERS[v.t] : TIERS[2]).calls / 5); } }, 1);
+  system.runInterval(() => { const t = Date.now(), d = t - last; last = t; acc += d; n++; if (d > worst) worst = d; for (const v of V.values()) { v.used = Math.max(0, v.used - (v.set.mode === "auto" ? TIERS[v.t] : TIERS.find(x => x.id === v.set.mode) ?? TIERS[2]).calls / 5); } }, 1);
   every(40, () => {
     M.mspt = acc / Math.max(1, n); M.worst = worst; acc = n = worst = 0; M.sentS = M.sent / 2; M.culledS = M.culled / 2; M.sent = M.culled = 0;
     const lag = clamp((M.mspt - 52) / 30, 0, 1); M.load = lag; M.scale = 1 - lag * .6;
