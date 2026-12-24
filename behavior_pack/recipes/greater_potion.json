@@ -1,0 +1,38 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:greater_potion"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "ts",
+   "hm"
+  ],
+  "key": {
+   "t": {
+    "item": "isekai:troll_blood"
+   },
+   "s": {
+    "item": "isekai:spirit_essence"
+   },
+   "h": {
+    "item": "isekai:health_potion"
+   },
+   "m": {
+    "item": "isekai:mana_potion"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:troll_blood"
+   }
+  ],
+  "result": {
+   "item": "isekai:greater_potion",
+   "count": 2
+  }
+ }
+}

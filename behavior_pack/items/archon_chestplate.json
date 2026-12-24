@@ -1,0 +1,46 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:archon_chestplate",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.archon_chestplate",
+   "minecraft:display_name": {
+    "value": "item.isekai:archon_chestplate.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:wearable": {
+    "slot": "slot.armor.chest",
+    "protection": 7
+   },
+   "minecraft:durability": {
+    "max_durability": 624
+   },
+   "minecraft:enchantable": {
+    "slot": "armor_torso",
+    "value": 14
+   },
+   "minecraft:rarity": "epic",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:armor",
+     "isekai:set_archon"
+    ]
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:mythril_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

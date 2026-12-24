@@ -1,0 +1,149 @@
+{
+ "format_version": "1.26.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "isekai:arcane_turret",
+   "is_summonable": true,
+   "is_spawnable": true,
+   "spawn_category": "monster"
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "isekai",
+     "arcane_turret",
+     "mob",
+     "ally"
+    ]
+   },
+   "minecraft:health": {
+    "value": 30,
+    "max": 30
+   },
+   "minecraft:collision_box": {
+    "width": 0.9,
+    "height": 1.5
+   },
+   "minecraft:movement": {
+    "value": 0.0
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:nameable": {},
+   "minecraft:is_hidden_when_invisible": {},
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:follow_range": {
+    "value": 32,
+    "max": 40
+   },
+   "minecraft:hurt_on_condition": {
+    "damage_conditions": [
+     {
+      "filters": {
+       "test": "in_lava",
+       "subject": "self",
+       "operator": "==",
+       "value": true
+      },
+      "cause": "lava",
+      "damage_per_tick": 4
+     }
+    ]
+   },
+   "minecraft:movement.basic": {},
+   "minecraft:attack": {
+    "damage": 5
+   },
+   "minecraft:experience_reward": {
+    "on_death": "0"
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 8,
+    "look_distance": 10,
+    "probability": 0.04
+   },
+   "minecraft:behavior.random_look_around": {
+    "priority": 9
+   },
+   "minecraft:tameable": {
+    "probability": 0.0,
+    "tame_items": []
+   },
+   "minecraft:is_tamed": {},
+   "minecraft:behavior.nearest_attackable_target": {
+    "priority": 3,
+    "must_see": true,
+    "must_see_forget_duration": 6.0,
+    "reselect_targets": true,
+    "within_radius": 16.0,
+    "entity_types": [
+     {
+      "filters": {
+       "all_of": [
+        {
+         "any_of": [
+          {
+           "test": "is_family",
+           "subject": "other",
+           "operator": "==",
+           "value": "monster"
+          }
+         ]
+        }
+       ]
+      },
+      "max_dist": 16
+     }
+    ]
+   },
+   "minecraft:behavior.owner_hurt_by_target": {
+    "priority": 1
+   },
+   "minecraft:behavior.owner_hurt_target": {
+    "priority": 2
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "on_damage": {
+       "filters": {
+        "test": "is_family",
+        "subject": "other",
+        "operator": "==",
+        "value": "player"
+       }
+      },
+      "deals_damage": "no"
+     },
+     {
+      "cause": "fall",
+      "deals_damage": "no"
+     }
+    ]
+   }
+  },
+  "component_groups": {
+   "isekai:gone": {
+    "minecraft:instant_despawn": {
+     "remove_child_entities": false
+    }
+   }
+  },
+  "events": {
+   "isekai:despawn": {
+    "add": {
+     "component_groups": [
+      "isekai:gone"
+     ]
+    }
+   }
+  }
+ }
+}

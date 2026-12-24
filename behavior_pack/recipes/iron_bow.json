@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:iron_bow"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " mt",
+   "m t",
+   " mt"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:iron_scrap"
+   },
+   "t": {
+    "item": "minecraft:string"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:iron_scrap"
+   }
+  ],
+  "result": {
+   "item": "isekai:iron_bow",
+   "count": 1
+  }
+ }
+}

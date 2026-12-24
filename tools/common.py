@@ -1,4 +1,5 @@
-import json, os, numpy as np
+import json, os
+import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BP, RP = ROOT + '/behavior_pack', ROOT + '/resource_pack'

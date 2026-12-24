@@ -1,0 +1,53 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:iron_greatsword",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.iron_greatsword",
+   "minecraft:display_name": {
+    "value": "item.isekai:iron_greatsword.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 9,
+   "minecraft:durability": {
+    "max_durability": 384
+   },
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 12
+   },
+   "minecraft:rarity": "common",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:weapon",
+     "isekai:greatsword",
+     "minecraft:is_sword"
+    ]
+   },
+   "minecraft:swing_duration": {
+    "value": 0.7
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:cooldown": {
+    "category": "isk_tech",
+    "duration": 0.5
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:iron_scrap"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

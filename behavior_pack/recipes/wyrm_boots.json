@@ -1,0 +1,29 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:wyrm_boots"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "m m",
+   "m m"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:dragon_scale"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:dragon_scale"
+   }
+  ],
+  "result": {
+   "item": "isekai:wyrm_boots",
+   "count": 1
+  }
+ }
+}

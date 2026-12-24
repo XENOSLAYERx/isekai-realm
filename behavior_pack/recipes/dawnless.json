@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:dawnless"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mrm",
+   "sws",
+   "msm"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:seraph_plume"
+   },
+   "w": {
+    "item": "isekai:sunsteel_sword"
+   },
+   "m": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:seraph_plume"
+   }
+  ],
+  "result": {
+   "item": "isekai:dawnless",
+   "count": 1
+  }
+ }
+}

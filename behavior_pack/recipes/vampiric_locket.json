@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:vampiric_locket"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "ooo",
+   "o o",
+   " t "
+  ],
+  "key": {
+   "o": {
+    "item": "isekai:mythril_ingot"
+   },
+   "t": {
+    "item": "isekai:troll_blood"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:mythril_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:vampiric_locket",
+   "count": 1
+  }
+ }
+}

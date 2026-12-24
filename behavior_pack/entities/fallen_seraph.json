@@ -1,0 +1,191 @@
+{
+ "format_version": "1.26.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "isekai:fallen_seraph",
+   "is_summonable": true,
+   "is_spawnable": true,
+   "spawn_category": "monster"
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "isekai",
+     "fallen_seraph",
+     "mob",
+     "celestial",
+     "winged",
+     "boss",
+     "monster",
+     "isekai_foe"
+    ]
+   },
+   "minecraft:health": {
+    "value": 760,
+    "max": 760
+   },
+   "minecraft:collision_box": {
+    "width": 1.2,
+    "height": 3.1
+   },
+   "minecraft:movement": {
+    "value": 0.28
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:nameable": {},
+   "minecraft:is_hidden_when_invisible": {},
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:follow_range": {
+    "value": 32,
+    "max": 40
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1.0
+   },
+   "minecraft:fire_immune": {},
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "fall",
+      "deals_damage": "no"
+     },
+     {
+      "cause": "suffocation",
+      "deals_damage": "no"
+     },
+     {
+      "cause": "drowning",
+      "deals_damage": "no"
+     }
+    ]
+   },
+   "minecraft:movement.fly": {},
+   "minecraft:navigation.fly": {
+    "can_path_over_water": true,
+    "can_path_from_air": true
+   },
+   "minecraft:can_fly": {},
+   "minecraft:flying_speed": {
+    "value": 0.14
+   },
+   "minecraft:jump.static": {},
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:behavior.random_fly": {
+    "priority": 7,
+    "xz_dist": 10,
+    "y_dist": 3,
+    "y_offset": 0,
+    "speed_multiplier": 1.0,
+    "can_land_on_trees": false,
+    "avoid_damage_blocks": true
+   },
+   "minecraft:attack": {
+    "damage": 23
+   },
+   "minecraft:experience_reward": {
+    "on_death": "query.last_hit_by_player ? 498 : 0"
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 8,
+    "look_distance": 10,
+    "probability": 0.04
+   },
+   "minecraft:behavior.random_look_around": {
+    "priority": 9
+   },
+   "minecraft:behavior.hurt_by_target": {
+    "priority": 1,
+    "alert_same_type": false
+   },
+   "minecraft:behavior.nearest_attackable_target": {
+    "priority": 2,
+    "must_see": false,
+    "must_see_forget_duration": 6.0,
+    "reselect_targets": true,
+    "within_radius": 40.0,
+    "entity_types": [
+     {
+      "filters": {
+       "all_of": [
+        {
+         "any_of": [
+          {
+           "test": "is_family",
+           "subject": "other",
+           "operator": "==",
+           "value": "player"
+          },
+          {
+           "test": "is_family",
+           "subject": "other",
+           "operator": "==",
+           "value": "ally"
+          },
+          {
+           "test": "is_family",
+           "subject": "other",
+           "operator": "==",
+           "value": "isk_guard"
+          }
+         ]
+        }
+       ]
+      },
+      "max_dist": 40
+     }
+    ]
+   },
+   "minecraft:behavior.melee_box_attack": {
+    "priority": 4,
+    "speed_multiplier": 1.15,
+    "track_target": true,
+    "horizontal_reach": 1.02
+   },
+   "minecraft:loot": {
+    "table": "loot_tables/isekai/fallen_seraph.json"
+   },
+   "minecraft:persistent": {},
+   "minecraft:boss": {
+    "hud_range": 55,
+    "name": "Seraphiel, the Fallen",
+    "should_darken_sky": false
+   }
+  },
+  "component_groups": {
+   "isekai:keep": {
+    "minecraft:persistent": {}
+   },
+   "isekai:gone": {
+    "minecraft:instant_despawn": {
+     "remove_child_entities": false
+    }
+   }
+  },
+  "events": {
+   "isekai:keep": {
+    "add": {
+     "component_groups": [
+      "isekai:keep"
+     ]
+    }
+   },
+   "isekai:despawn": {
+    "add": {
+     "component_groups": [
+      "isekai:gone"
+     ]
+    }
+   }
+  }
+ }
+}

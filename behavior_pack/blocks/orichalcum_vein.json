@@ -1,0 +1,37 @@
+{
+ "format_version": "1.26.20",
+ "minecraft:block": {
+  "description": {
+   "identifier": "isekai:orichalcum_vein",
+   "menu_category": {
+    "category": "nature"
+   }
+  },
+  "components": {
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "isekai_orichalcum_vein",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 28.0,
+    "item_specific_speeds": [
+     {
+      "item": {
+       "tags": "query.any_tag('minecraft:iron_tier','minecraft:diamond_tier','minecraft:netherite_tier') && query.any_tag('minecraft:is_pickaxe')"
+      },
+      "destroy_speed": 8
+     }
+    ]
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 6
+   },
+   "minecraft:map_color": "#6a7080",
+   "minecraft:light_emission": 2,
+   "minecraft:loot": "loot_tables/isekai/blocks/orichalcum_vein.json"
+  }
+ }
+}

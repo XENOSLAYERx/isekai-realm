@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:steel_tome"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mcm",
+   "cbc",
+   "mcm"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:steel_ingot"
+   },
+   "c": {
+    "item": "isekai:mana_crystal"
+   },
+   "b": {
+    "item": "minecraft:book"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:steel_tome",
+   "count": 1
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:antidote_salve"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "gm",
+   "eb"
+  ],
+  "key": {
+   "g": {
+    "item": "isekai:grave_moss"
+   },
+   "m": {
+    "item": "minecraft:honey_bottle"
+   },
+   "e": {
+    "item": "isekai:spirit_essence"
+   },
+   "b": {
+    "item": "minecraft:bowl"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:grave_moss"
+   }
+  ],
+  "result": {
+   "item": "isekai:antidote_salve",
+   "count": 2
+  }
+ }
+}

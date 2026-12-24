@@ -1,0 +1,20 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "isekai:wyrm_helmet",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/a_wyrm_helmet"
+   },
+   "geometry": {
+    "default": "geometry.isekai.a_wyrm_helmet"
+   },
+   "render_controllers": [
+    "controller.render.isekai.weapon"
+   ]
+  }
+ }
+}

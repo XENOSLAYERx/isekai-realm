@@ -1,0 +1,24 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:frostbound_ring",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.frostbound_ring",
+   "minecraft:display_name": {
+    "value": "item.isekai:frostbound_ring.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:rarity": "rare",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:accessory"
+    ]
+   }
+  }
+ }
+}

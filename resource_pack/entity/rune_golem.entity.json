@@ -1,0 +1,41 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:rune_golem",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/rune_golem"
+   },
+   "geometry": {
+    "default": "geometry.isekai.rune_golem"
+   },
+   "animations": {
+    "walk": "animation.isekai.biped.walk",
+    "idle": "animation.isekai.biped.idle",
+    "attack": "animation.isekai.biped.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.35",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#5e7b76",
+    "overlay_color": "#7dccdb"
+   }
+  }
+ }
+}

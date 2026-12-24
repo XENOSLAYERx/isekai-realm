@@ -1,0 +1,178 @@
+{
+ "format_version": "1.26.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "isekai:npc_demon_noble",
+   "is_summonable": true,
+   "is_spawnable": true,
+   "spawn_category": "creature"
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "isekai",
+     "isekai_npc",
+     "npc_demon_noble",
+     "mob"
+    ]
+   },
+   "minecraft:health": {
+    "value": 60,
+    "max": 60
+   },
+   "minecraft:collision_box": {
+    "width": 0.6,
+    "height": 2.0
+   },
+   "minecraft:movement": {
+    "value": 0.25
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:nameable": {
+    "always_show": true,
+    "allow_name_tag_renaming": false
+   },
+   "minecraft:is_hidden_when_invisible": {},
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:follow_range": {
+    "value": 32,
+    "max": 40
+   },
+   "minecraft:knockback_resistance": {
+    "value": 0.4
+   },
+   "minecraft:jump.static": {},
+   "minecraft:movement.basic": {},
+   "minecraft:can_climb": {},
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "avoid_water": true,
+    "avoid_damage_blocks": true,
+    "can_open_doors": true
+   },
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:behavior.random_stroll": {
+    "priority": 7,
+    "speed_multiplier": 0.55,
+    "xz_dist": 5,
+    "y_dist": 2,
+    "interval": 160
+   },
+   "minecraft:persistent": {},
+   "minecraft:home": {
+    "restriction_radius": 7,
+    "restriction_type": "random_movement"
+   },
+   "minecraft:behavior.move_towards_home_restriction": {
+    "priority": 5,
+    "speed_multiplier": 0.7
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 6,
+    "look_distance": 8,
+    "probability": 0.2
+   },
+   "minecraft:behavior.random_look_around": {
+    "priority": 8
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "on_damage": {
+       "filters": {
+        "test": "is_family",
+        "subject": "other",
+        "operator": "==",
+        "value": "player"
+       }
+      },
+      "deals_damage": "no"
+     },
+     {
+      "cause": "all",
+      "deals_damage": "yes",
+      "damage_multiplier": 0.0
+     }
+    ]
+   },
+   "minecraft:interact": {
+    "interactions": [
+     {
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "==",
+          "value": "player"
+         }
+        ]
+       }
+      },
+      "interact_text": "action.interact.isekai_talk",
+      "swing": false
+     }
+    ]
+   }
+  },
+  "component_groups": {
+   "isekai:gone": {
+    "minecraft:instant_despawn": {
+     "remove_child_entities": false
+    }
+   },
+   "isekai:follow": {
+    "minecraft:tameable": {
+     "probability": 0.0,
+     "tame_items": []
+    },
+    "minecraft:is_tamed": {},
+    "minecraft:behavior.follow_owner": {
+     "priority": 1,
+     "speed_multiplier": 1.15,
+     "start_distance": 5,
+     "stop_distance": 2.5,
+     "can_teleport": false
+    },
+    "minecraft:home": {
+     "restriction_radius": 9999,
+     "restriction_type": "none"
+    }
+   }
+  },
+  "events": {
+   "isekai:despawn": {
+    "add": {
+     "component_groups": [
+      "isekai:gone"
+     ]
+    }
+   },
+   "isekai:follow": {
+    "add": {
+     "component_groups": [
+      "isekai:follow"
+     ]
+    }
+   },
+   "isekai:unfollow": {
+    "remove": {
+     "component_groups": [
+      "isekai:follow"
+     ]
+    }
+   }
+  }
+ }
+}

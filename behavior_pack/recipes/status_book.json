@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:status_book"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " p ",
+   "pbp",
+   " p "
+  ],
+  "key": {
+   "p": {
+    "item": "isekai:mana_crystal"
+   },
+   "b": {
+    "item": "minecraft:book"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:mana_crystal"
+   }
+  ],
+  "result": {
+   "item": "isekai:status_book",
+   "count": 1
+  }
+ }
+}

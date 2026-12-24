@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:sunsteel_bow"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " mt",
+   "m t",
+   " mt"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "t": {
+    "item": "minecraft:string"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:orichalcum_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:sunsteel_bow",
+   "count": 1
+  }
+ }
+}

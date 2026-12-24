@@ -1,0 +1,53 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:steel_tome",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.steel_tome",
+   "minecraft:display_name": {
+    "value": "item.isekai:steel_tome.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 4,
+   "minecraft:durability": {
+    "max_durability": 496
+   },
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 12
+   },
+   "minecraft:rarity": "uncommon",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:weapon",
+     "isekai:tome",
+     "minecraft:is_sword"
+    ]
+   },
+   "minecraft:swing_duration": {
+    "value": 0.45
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:cooldown": {
+    "category": "isk_tech",
+    "duration": 0.5
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:steel_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

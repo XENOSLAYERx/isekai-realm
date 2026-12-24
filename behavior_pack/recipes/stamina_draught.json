@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:stamina_draught"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "h",
+   "s",
+   "g"
+  ],
+  "key": {
+   "h": {
+    "item": "isekai:horn_shard"
+   },
+   "s": {
+    "item": "minecraft:sugar"
+   },
+   "g": {
+    "item": "minecraft:glass_bottle"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:horn_shard"
+   }
+  ],
+  "result": {
+   "item": "isekai:stamina_draught",
+   "count": 2
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:bandit_captain",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/bandit_captain"
+   },
+   "geometry": {
+    "default": "geometry.isekai.bandit_captain"
+   },
+   "animations": {
+    "walk": "animation.isekai.biped.walk",
+    "idle": "animation.isekai.biped.idle",
+    "attack": "animation.isekai.biped.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.08",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#844d3c",
+    "overlay_color": "#e3ca99"
+   }
+  }
+ }
+}

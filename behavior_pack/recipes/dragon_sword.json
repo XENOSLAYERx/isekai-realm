@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:dragon_sword"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " m ",
+   " m ",
+   " s "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:dragon_scale"
+   },
+   "s": {
+    "item": "isekai:orichalcum_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:dragon_scale"
+   }
+  ],
+  "result": {
+   "item": "isekai:dragon_sword",
+   "count": 1
+  }
+ }
+}

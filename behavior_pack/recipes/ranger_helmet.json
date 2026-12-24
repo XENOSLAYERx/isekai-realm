@@ -1,0 +1,29 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:ranger_helmet"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mmm",
+   "m m"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:thick_hide"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:thick_hide"
+   }
+  ],
+  "result": {
+   "item": "isekai:ranger_helmet",
+   "count": 1
+  }
+ }
+}

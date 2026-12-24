@@ -1,0 +1,30 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:guild_chestplate"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "m m",
+   "mmm",
+   "mmm"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:steel_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:guild_chestplate",
+   "count": 1
+  }
+ }
+}

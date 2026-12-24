@@ -1,0 +1,24 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:colossus_core",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.colossus_core",
+   "minecraft:display_name": {
+    "value": "item.isekai:colossus_core.name"
+   },
+   "minecraft:max_stack_size": 16,
+   "minecraft:rarity": "epic",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:material"
+    ]
+   }
+  }
+ }
+}

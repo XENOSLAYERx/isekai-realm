@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:dragon_staff"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " cm",
+   " sc",
+   "s  "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:dragon_scale"
+   },
+   "s": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "c": {
+    "item": "isekai:mana_crystal"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:dragon_scale"
+   }
+  ],
+  "result": {
+   "item": "isekai:dragon_staff",
+   "count": 1
+  }
+ }
+}

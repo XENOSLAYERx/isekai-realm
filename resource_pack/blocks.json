@@ -1,0 +1,40 @@
+{
+ "format_version": [
+  1,
+  1,
+  0
+ ],
+ "isekai:mythril_vein": {
+  "sound": "stone"
+ },
+ "isekai:orichalcum_vein": {
+  "sound": "stone"
+ },
+ "isekai:mana_vein": {
+  "sound": "amethyst_block"
+ },
+ "isekai:waystone": {
+  "sound": "stone"
+ },
+ "isekai:quest_board": {
+  "sound": "stone"
+ },
+ "isekai:boss_altar": {
+  "sound": "stone"
+ },
+ "isekai:mana_cluster": {
+  "sound": "amethyst_block"
+ },
+ "isekai:rune_lamp": {
+  "sound": "amethyst_block"
+ },
+ "isekai:rune_floor": {
+  "sound": "stone"
+ },
+ "isekai:aether_brick": {
+  "sound": "stone"
+ },
+ "isekai:void_brick": {
+  "sound": "stone"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:mythril_dagger"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "m ",
+   "s "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:mythril_ingot"
+   },
+   "s": {
+    "item": "isekai:treant_bark"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:mythril_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:mythril_dagger",
+   "count": 1
+  }
+ }
+}

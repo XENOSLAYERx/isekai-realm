@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:worldeye"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mrm",
+   "sws",
+   "msm"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:void_iris"
+   },
+   "w": {
+    "item": "isekai:dragon_tome"
+   },
+   "m": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:void_iris"
+   }
+  ],
+  "result": {
+   "item": "isekai:worldeye",
+   "count": 1
+  }
+ }
+}

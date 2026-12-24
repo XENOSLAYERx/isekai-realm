@@ -1,0 +1,41 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:earth_drake",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/earth_drake"
+   },
+   "geometry": {
+    "default": "geometry.isekai.earth_drake"
+   },
+   "animations": {
+    "walk": "animation.isekai.dragon.walk",
+    "idle": "animation.isekai.dragon.idle",
+    "attack": "animation.isekai.dragon.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "0.7",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#836e46",
+    "overlay_color": "#e4c488"
+   }
+  }
+ }
+}

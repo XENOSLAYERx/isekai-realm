@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:stormglass_earring"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "b",
+   "g",
+   "m"
+  ],
+  "key": {
+   "b": {
+    "item": "isekai:thunder_bristle"
+   },
+   "g": {
+    "item": "isekai:mana_crystal"
+   },
+   "m": {
+    "item": "isekai:mythril_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:thunder_bristle"
+   }
+  ],
+  "result": {
+   "item": "isekai:stormglass_earring",
+   "count": 1
+  }
+ }
+}

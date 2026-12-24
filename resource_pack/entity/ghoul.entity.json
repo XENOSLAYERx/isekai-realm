@@ -1,0 +1,41 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:ghoul",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/ghoul"
+   },
+   "geometry": {
+    "default": "geometry.isekai.ghoul"
+   },
+   "animations": {
+    "walk": "animation.isekai.biped.walk",
+    "idle": "animation.isekai.biped.idle",
+    "attack": "animation.isekai.biped.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.0",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#756f61",
+    "overlay_color": "#aeb297"
+   }
+  }
+ }
+}

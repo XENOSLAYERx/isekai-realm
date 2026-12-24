@@ -1,0 +1,28 @@
+{
+ "format_version": "1.26.20",
+ "minecraft:block": {
+  "description": {
+   "identifier": "isekai:aether_brick",
+   "menu_category": {
+    "category": "construction"
+   }
+  },
+  "components": {
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "isekai_aether_brick",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:light_emission": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 3
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 30
+   },
+   "minecraft:map_color": "#5a6088"
+  }
+ }
+}

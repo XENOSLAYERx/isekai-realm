@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:band_of_embers"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " e ",
+   "m m",
+   " m "
+  ],
+  "key": {
+   "e": {
+    "item": "isekai:infernal_ember"
+   },
+   "m": {
+    "item": "isekai:mythril_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:infernal_ember"
+   }
+  ],
+  "result": {
+   "item": "isekai:band_of_embers",
+   "count": 1
+  }
+ }
+}

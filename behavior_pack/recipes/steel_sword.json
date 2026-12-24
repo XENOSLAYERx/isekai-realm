@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:steel_sword"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " m ",
+   " m ",
+   " s "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:steel_ingot"
+   },
+   "s": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:steel_sword",
+   "count": 1
+  }
+ }
+}

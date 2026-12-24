@@ -1,0 +1,44 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:wisp",
+   "materials": {
+    "default": "entity_alphablend"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/wisp",
+    "v1": "textures/entity/isekai/wisp_1",
+    "v2": "textures/entity/isekai/wisp_2"
+   },
+   "geometry": {
+    "default": "geometry.isekai.wisp",
+    "v1": "geometry.isekai.wisp_1",
+    "v2": "geometry.isekai.wisp_2"
+   },
+   "animations": {
+    "walk": "animation.isekai.floater.walk",
+    "idle": "animation.isekai.floater.idle",
+    "attack": "animation.isekai.floater.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.0",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.wisp"
+   ],
+   "spawn_egg": {
+    "base_color": "#7bdbb0",
+    "overlay_color": "#dcfce1"
+   }
+  }
+ }
+}

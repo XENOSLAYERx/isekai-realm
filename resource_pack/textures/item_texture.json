@@ -1,0 +1,462 @@
+{
+ "resource_pack_name": "isekai",
+ "texture_name": "atlas.items",
+ "texture_data": {
+  "isekai.iron_sword": {
+   "textures": "textures/items/isekai/iron_sword"
+  },
+  "isekai.iron_greatsword": {
+   "textures": "textures/items/isekai/iron_greatsword"
+  },
+  "isekai.iron_dagger": {
+   "textures": "textures/items/isekai/iron_dagger"
+  },
+  "isekai.iron_spear": {
+   "textures": "textures/items/isekai/iron_spear"
+  },
+  "isekai.iron_bow": {
+   "textures": "textures/items/isekai/iron_bow"
+  },
+  "isekai.iron_staff": {
+   "textures": "textures/items/isekai/iron_staff"
+  },
+  "isekai.iron_scythe": {
+   "textures": "textures/items/isekai/iron_scythe"
+  },
+  "isekai.iron_tome": {
+   "textures": "textures/items/isekai/iron_tome"
+  },
+  "isekai.steel_sword": {
+   "textures": "textures/items/isekai/steel_sword"
+  },
+  "isekai.steel_greatsword": {
+   "textures": "textures/items/isekai/steel_greatsword"
+  },
+  "isekai.steel_dagger": {
+   "textures": "textures/items/isekai/steel_dagger"
+  },
+  "isekai.steel_spear": {
+   "textures": "textures/items/isekai/steel_spear"
+  },
+  "isekai.steel_bow": {
+   "textures": "textures/items/isekai/steel_bow"
+  },
+  "isekai.steel_staff": {
+   "textures": "textures/items/isekai/steel_staff"
+  },
+  "isekai.steel_scythe": {
+   "textures": "textures/items/isekai/steel_scythe"
+  },
+  "isekai.steel_tome": {
+   "textures": "textures/items/isekai/steel_tome"
+  },
+  "isekai.mythril_sword": {
+   "textures": "textures/items/isekai/mythril_sword"
+  },
+  "isekai.mythril_greatsword": {
+   "textures": "textures/items/isekai/mythril_greatsword"
+  },
+  "isekai.mythril_dagger": {
+   "textures": "textures/items/isekai/mythril_dagger"
+  },
+  "isekai.mythril_spear": {
+   "textures": "textures/items/isekai/mythril_spear"
+  },
+  "isekai.mythril_bow": {
+   "textures": "textures/items/isekai/mythril_bow"
+  },
+  "isekai.mythril_staff": {
+   "textures": "textures/items/isekai/mythril_staff"
+  },
+  "isekai.mythril_scythe": {
+   "textures": "textures/items/isekai/mythril_scythe"
+  },
+  "isekai.mythril_tome": {
+   "textures": "textures/items/isekai/mythril_tome"
+  },
+  "isekai.sunsteel_sword": {
+   "textures": "textures/items/isekai/sunsteel_sword"
+  },
+  "isekai.sunsteel_greatsword": {
+   "textures": "textures/items/isekai/sunsteel_greatsword"
+  },
+  "isekai.sunsteel_dagger": {
+   "textures": "textures/items/isekai/sunsteel_dagger"
+  },
+  "isekai.sunsteel_spear": {
+   "textures": "textures/items/isekai/sunsteel_spear"
+  },
+  "isekai.sunsteel_bow": {
+   "textures": "textures/items/isekai/sunsteel_bow"
+  },
+  "isekai.sunsteel_staff": {
+   "textures": "textures/items/isekai/sunsteel_staff"
+  },
+  "isekai.sunsteel_scythe": {
+   "textures": "textures/items/isekai/sunsteel_scythe"
+  },
+  "isekai.sunsteel_tome": {
+   "textures": "textures/items/isekai/sunsteel_tome"
+  },
+  "isekai.dragon_sword": {
+   "textures": "textures/items/isekai/dragon_sword"
+  },
+  "isekai.dragon_greatsword": {
+   "textures": "textures/items/isekai/dragon_greatsword"
+  },
+  "isekai.dragon_dagger": {
+   "textures": "textures/items/isekai/dragon_dagger"
+  },
+  "isekai.dragon_spear": {
+   "textures": "textures/items/isekai/dragon_spear"
+  },
+  "isekai.dragon_bow": {
+   "textures": "textures/items/isekai/dragon_bow"
+  },
+  "isekai.dragon_staff": {
+   "textures": "textures/items/isekai/dragon_staff"
+  },
+  "isekai.dragon_scythe": {
+   "textures": "textures/items/isekai/dragon_scythe"
+  },
+  "isekai.dragon_tome": {
+   "textures": "textures/items/isekai/dragon_tome"
+  },
+  "isekai.void_sword": {
+   "textures": "textures/items/isekai/void_sword"
+  },
+  "isekai.void_greatsword": {
+   "textures": "textures/items/isekai/void_greatsword"
+  },
+  "isekai.void_dagger": {
+   "textures": "textures/items/isekai/void_dagger"
+  },
+  "isekai.void_spear": {
+   "textures": "textures/items/isekai/void_spear"
+  },
+  "isekai.void_bow": {
+   "textures": "textures/items/isekai/void_bow"
+  },
+  "isekai.void_staff": {
+   "textures": "textures/items/isekai/void_staff"
+  },
+  "isekai.void_scythe": {
+   "textures": "textures/items/isekai/void_scythe"
+  },
+  "isekai.void_tome": {
+   "textures": "textures/items/isekai/void_tome"
+  },
+  "isekai.crownsplitter": {
+   "textures": "textures/items/isekai/crownsplitter"
+  },
+  "isekai.sovereign_ladle": {
+   "textures": "textures/items/isekai/sovereign_ladle"
+  },
+  "isekai.foxfire_fang": {
+   "textures": "textures/items/isekai/foxfire_fang"
+  },
+  "isekai.gravecaller": {
+   "textures": "textures/items/isekai/gravecaller"
+  },
+  "isekai.colossus_heart": {
+   "textures": "textures/items/isekai/colossus_heart"
+  },
+  "isekai.dawnless": {
+   "textures": "textures/items/isekai/dawnless"
+  },
+  "isekai.hellbrand": {
+   "textures": "textures/items/isekai/hellbrand"
+  },
+  "isekai.ignivar_wing": {
+   "textures": "textures/items/isekai/ignivar_wing"
+  },
+  "isekai.worldeye": {
+   "textures": "textures/items/isekai/worldeye"
+  },
+  "isekai.first_oath": {
+   "textures": "textures/items/isekai/first_oath"
+  },
+  "isekai.ranger_helmet": {
+   "textures": "textures/items/isekai/ranger_helmet"
+  },
+  "isekai.ranger_chestplate": {
+   "textures": "textures/items/isekai/ranger_chestplate"
+  },
+  "isekai.ranger_leggings": {
+   "textures": "textures/items/isekai/ranger_leggings"
+  },
+  "isekai.ranger_boots": {
+   "textures": "textures/items/isekai/ranger_boots"
+  },
+  "isekai.guild_helmet": {
+   "textures": "textures/items/isekai/guild_helmet"
+  },
+  "isekai.guild_chestplate": {
+   "textures": "textures/items/isekai/guild_chestplate"
+  },
+  "isekai.guild_leggings": {
+   "textures": "textures/items/isekai/guild_leggings"
+  },
+  "isekai.guild_boots": {
+   "textures": "textures/items/isekai/guild_boots"
+  },
+  "isekai.archon_helmet": {
+   "textures": "textures/items/isekai/archon_helmet"
+  },
+  "isekai.archon_chestplate": {
+   "textures": "textures/items/isekai/archon_chestplate"
+  },
+  "isekai.archon_leggings": {
+   "textures": "textures/items/isekai/archon_leggings"
+  },
+  "isekai.archon_boots": {
+   "textures": "textures/items/isekai/archon_boots"
+  },
+  "isekai.wyrm_helmet": {
+   "textures": "textures/items/isekai/wyrm_helmet"
+  },
+  "isekai.wyrm_chestplate": {
+   "textures": "textures/items/isekai/wyrm_chestplate"
+  },
+  "isekai.wyrm_leggings": {
+   "textures": "textures/items/isekai/wyrm_leggings"
+  },
+  "isekai.wyrm_boots": {
+   "textures": "textures/items/isekai/wyrm_boots"
+  },
+  "isekai.abyss_helmet": {
+   "textures": "textures/items/isekai/abyss_helmet"
+  },
+  "isekai.abyss_chestplate": {
+   "textures": "textures/items/isekai/abyss_chestplate"
+  },
+  "isekai.abyss_leggings": {
+   "textures": "textures/items/isekai/abyss_leggings"
+  },
+  "isekai.abyss_boots": {
+   "textures": "textures/items/isekai/abyss_boots"
+  },
+  "isekai.copper_charm": {
+   "textures": "textures/items/isekai/copper_charm"
+  },
+  "isekai.captains_ring": {
+   "textures": "textures/items/isekai/captains_ring"
+  },
+  "isekai.windstep_anklet": {
+   "textures": "textures/items/isekai/windstep_anklet"
+  },
+  "isekai.band_of_embers": {
+   "textures": "textures/items/isekai/band_of_embers"
+  },
+  "isekai.frostbound_ring": {
+   "textures": "textures/items/isekai/frostbound_ring"
+  },
+  "isekai.stormglass_earring": {
+   "textures": "textures/items/isekai/stormglass_earring"
+  },
+  "isekai.vampiric_locket": {
+   "textures": "textures/items/isekai/vampiric_locket"
+  },
+  "isekai.sages_monocle": {
+   "textures": "textures/items/isekai/sages_monocle"
+  },
+  "isekai.guardian_idol": {
+   "textures": "textures/items/isekai/guardian_idol"
+  },
+  "isekai.soulbound_pendant": {
+   "textures": "textures/items/isekai/soulbound_pendant"
+  },
+  "isekai.crown_of_two_worlds": {
+   "textures": "textures/items/isekai/crown_of_two_worlds"
+  },
+  "isekai.health_potion": {
+   "textures": "textures/items/isekai/health_potion"
+  },
+  "isekai.mana_potion": {
+   "textures": "textures/items/isekai/mana_potion"
+  },
+  "isekai.greater_potion": {
+   "textures": "textures/items/isekai/greater_potion"
+  },
+  "isekai.stamina_draught": {
+   "textures": "textures/items/isekai/stamina_draught"
+  },
+  "isekai.antidote_salve": {
+   "textures": "textures/items/isekai/antidote_salve"
+  },
+  "isekai.skill_scroll": {
+   "textures": "textures/items/isekai/skill_scroll"
+  },
+  "isekai.evolution_catalyst": {
+   "textures": "textures/items/isekai/evolution_catalyst"
+  },
+  "isekai.reset_hourglass": {
+   "textures": "textures/items/isekai/reset_hourglass"
+  },
+  "isekai.recall_crystal": {
+   "textures": "textures/items/isekai/recall_crystal"
+  },
+  "isekai.status_book": {
+   "textures": "textures/items/isekai/status_book"
+  },
+  "isekai.sigil_1": {
+   "textures": "textures/items/isekai/sigil_1"
+  },
+  "isekai.sigil_2": {
+   "textures": "textures/items/isekai/sigil_2"
+  },
+  "isekai.sigil_3": {
+   "textures": "textures/items/isekai/sigil_3"
+  },
+  "isekai.sigil_4": {
+   "textures": "textures/items/isekai/sigil_4"
+  },
+  "isekai.boss_effigy": {
+   "textures": "textures/items/isekai/boss_effigy"
+  },
+  "isekai.goblin_ear": {
+   "textures": "textures/items/isekai/goblin_ear"
+  },
+  "isekai.slime_core": {
+   "textures": "textures/items/isekai/slime_core"
+  },
+  "isekai.crude_hide": {
+   "textures": "textures/items/isekai/crude_hide"
+  },
+  "isekai.iron_scrap": {
+   "textures": "textures/items/isekai/iron_scrap"
+  },
+  "isekai.beast_fang": {
+   "textures": "textures/items/isekai/beast_fang"
+  },
+  "isekai.horn_shard": {
+   "textures": "textures/items/isekai/horn_shard"
+  },
+  "isekai.bone_dust": {
+   "textures": "textures/items/isekai/bone_dust"
+  },
+  "isekai.thick_hide": {
+   "textures": "textures/items/isekai/thick_hide"
+  },
+  "isekai.orc_tusk": {
+   "textures": "textures/items/isekai/orc_tusk"
+  },
+  "isekai.cursed_bone": {
+   "textures": "textures/items/isekai/cursed_bone"
+  },
+  "isekai.grave_moss": {
+   "textures": "textures/items/isekai/grave_moss"
+  },
+  "isekai.ectoplasm": {
+   "textures": "textures/items/isekai/ectoplasm"
+  },
+  "isekai.spirit_essence": {
+   "textures": "textures/items/isekai/spirit_essence"
+  },
+  "isekai.thunder_bristle": {
+   "textures": "textures/items/isekai/thunder_bristle"
+  },
+  "isekai.treant_bark": {
+   "textures": "textures/items/isekai/treant_bark"
+  },
+  "isekai.storm_feather": {
+   "textures": "textures/items/isekai/storm_feather"
+  },
+  "isekai.reptile_scale": {
+   "textures": "textures/items/isekai/reptile_scale"
+  },
+  "isekai.petrified_eye": {
+   "textures": "textures/items/isekai/petrified_eye"
+  },
+  "isekai.troll_blood": {
+   "textures": "textures/items/isekai/troll_blood"
+  },
+  "isekai.mimic_tooth": {
+   "textures": "textures/items/isekai/mimic_tooth"
+  },
+  "isekai.infernal_ember": {
+   "textures": "textures/items/isekai/infernal_ember"
+  },
+  "isekai.demon_horn": {
+   "textures": "textures/items/isekai/demon_horn"
+  },
+  "isekai.soul_shard": {
+   "textures": "textures/items/isekai/soul_shard"
+  },
+  "isekai.mana_crystal": {
+   "textures": "textures/items/isekai/mana_crystal"
+  },
+  "isekai.rune_fragment": {
+   "textures": "textures/items/isekai/rune_fragment"
+  },
+  "isekai.golem_core": {
+   "textures": "textures/items/isekai/golem_core"
+  },
+  "isekai.ancient_gear": {
+   "textures": "textures/items/isekai/ancient_gear"
+  },
+  "isekai.dragon_scale": {
+   "textures": "textures/items/isekai/dragon_scale"
+  },
+  "isekai.void_shard": {
+   "textures": "textures/items/isekai/void_shard"
+  },
+  "isekai.champion_seal": {
+   "textures": "textures/items/isekai/champion_seal"
+  },
+  "isekai.stolen_ledger": {
+   "textures": "textures/items/isekai/stolen_ledger"
+  },
+  "isekai.veil_writ": {
+   "textures": "textures/items/isekai/veil_writ"
+  },
+  "isekai.steel_ingot": {
+   "textures": "textures/items/isekai/steel_ingot"
+  },
+  "isekai.mythril_ore": {
+   "textures": "textures/items/isekai/mythril_ore"
+  },
+  "isekai.mythril_ingot": {
+   "textures": "textures/items/isekai/mythril_ingot"
+  },
+  "isekai.orichalcum_ore": {
+   "textures": "textures/items/isekai/orichalcum_ore"
+  },
+  "isekai.orichalcum_ingot": {
+   "textures": "textures/items/isekai/orichalcum_ingot"
+  },
+  "isekai.kings_crest": {
+   "textures": "textures/items/isekai/kings_crest"
+  },
+  "isekai.sovereign_jelly": {
+   "textures": "textures/items/isekai/sovereign_jelly"
+  },
+  "isekai.fox_bead": {
+   "textures": "textures/items/isekai/fox_bead"
+  },
+  "isekai.lich_phylactery": {
+   "textures": "textures/items/isekai/lich_phylactery"
+  },
+  "isekai.colossus_core": {
+   "textures": "textures/items/isekai/colossus_core"
+  },
+  "isekai.seraph_plume": {
+   "textures": "textures/items/isekai/seraph_plume"
+  },
+  "isekai.demon_sigil": {
+   "textures": "textures/items/isekai/demon_sigil"
+  },
+  "isekai.dragon_heart": {
+   "textures": "textures/items/isekai/dragon_heart"
+  },
+  "isekai.void_iris": {
+   "textures": "textures/items/isekai/void_iris"
+  },
+  "isekai.escort_letter": {
+   "textures": "textures/items/isekai/escort_letter"
+  },
+  "isekai.world_shard": {
+   "textures": "textures/items/isekai/world_shard"
+  }
+ }
+}

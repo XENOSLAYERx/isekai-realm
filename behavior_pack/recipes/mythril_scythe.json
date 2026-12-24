@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:mythril_scythe"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mmm",
+   " sm",
+   " s "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:mythril_ingot"
+   },
+   "s": {
+    "item": "isekai:treant_bark"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:mythril_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:mythril_scythe",
+   "count": 1
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:slime_core",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.slime_core",
+   "minecraft:display_name": {
+    "value": "item.isekai:slime_core.name"
+   },
+   "minecraft:max_stack_size": 64,
+   "minecraft:rarity": "common",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:material"
+    ]
+   }
+  }
+ }
+}

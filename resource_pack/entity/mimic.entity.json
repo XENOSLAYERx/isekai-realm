@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:mimic",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/mimic"
+   },
+   "geometry": {
+    "default": "geometry.isekai.mimic"
+   },
+   "animations": {
+    "walk": "animation.isekai.blob.walk",
+    "idle": "animation.isekai.blob.idle",
+    "attack": "animation.isekai.blob.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.0",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#a36a36",
+    "overlay_color": "#f5d27b"
+   }
+  }
+ }
+}

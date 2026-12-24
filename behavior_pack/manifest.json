@@ -1,0 +1,70 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Isekai: Rebirth \u00a77[BP]",
+  "description": "Two origins. Eighteen races. One second life.",
+  "uuid": "731fe778-7b79-5760-a401-0a1803549aa9",
+  "version": [
+   1,
+   0,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   70
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "45c0fd22-bf72-50f5-8054-efdf27b53f99",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "entry": "scripts/main.js",
+   "uuid": "5da81d98-4ad3-5b2e-9b7b-9a535afec878",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "uuid": "c298f9df-dc7b-57bf-bedb-7ab3240cdb6f",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.12.0"
+  },
+  {
+   "module_name": "@minecraft/server-ui",
+   "version": "2.4.0"
+  }
+ ],
+ "metadata": {
+  "authors": [
+   "Isekai Realm"
+  ],
+  "license": "All rights reserved",
+  "generated_with": {
+   "isekai_tools": [
+    "1.0.0"
+   ]
+  },
+  "product_type": "addon"
+ }
+}

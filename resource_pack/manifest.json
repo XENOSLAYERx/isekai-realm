@@ -1,0 +1,51 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Isekai: Rebirth \u00a77[RP]",
+  "description": "Models, animations, effects and sound for Isekai: Rebirth.",
+  "uuid": "c298f9df-dc7b-57bf-bedb-7ab3240cdb6f",
+  "version": [
+   1,
+   0,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   70
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "224b7810-9e69-5274-bfe3-039eb3f0bcbd",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "uuid": "731fe778-7b79-5760-a401-0a1803549aa9",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "metadata": {
+  "authors": [
+   "Isekai Realm"
+  ],
+  "license": "All rights reserved",
+  "generated_with": {
+   "isekai_tools": [
+    "1.0.0"
+   ]
+  },
+  "product_type": "addon"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:skill_scroll"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "rpr",
+   "psp",
+   "rpr"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:rune_fragment"
+   },
+   "p": {
+    "item": "minecraft:paper"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:rune_fragment"
+   }
+  ],
+  "result": {
+   "item": "isekai:skill_scroll",
+   "count": 1
+  }
+ }
+}

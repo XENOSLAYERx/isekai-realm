@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:boss_effigy"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "csc",
+   "sgs",
+   "csc"
+  ],
+  "key": {
+   "c": {
+    "item": "isekai:champion_seal"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   },
+   "g": {
+    "item": "isekai:golem_core"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:champion_seal"
+   }
+  ],
+  "result": {
+   "item": "isekai:boss_effigy",
+   "count": 1
+  }
+ }
+}

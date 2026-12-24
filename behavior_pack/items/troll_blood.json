@@ -1,0 +1,24 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:troll_blood",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.troll_blood",
+   "minecraft:display_name": {
+    "value": "item.isekai:troll_blood.name"
+   },
+   "minecraft:max_stack_size": 64,
+   "minecraft:rarity": "rare",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:material"
+    ]
+   }
+  }
+ }
+}

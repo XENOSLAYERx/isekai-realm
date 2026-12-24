@@ -1,0 +1,45 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:fallen_seraph",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/fallen_seraph"
+   },
+   "geometry": {
+    "default": "geometry.isekai.fallen_seraph"
+   },
+   "animations": {
+    "walk": "animation.isekai.flyer.walk",
+    "idle": "animation.isekai.flyer.idle",
+    "attack": "animation.isekai.flyer.attack",
+    "look": "animation.common.look_at_target",
+    "fly": "animation.isekai.flyer.fly"
+   },
+   "scripts": {
+    "scale": "1.7",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.is_on_ground && query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look",
+     {
+      "fly": "!query.is_on_ground"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#654f5b",
+    "overlay_color": "#e1d5d1"
+   }
+  }
+ }
+}

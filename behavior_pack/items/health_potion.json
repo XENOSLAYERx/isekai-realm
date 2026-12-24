@@ -1,0 +1,29 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:health_potion",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.health_potion",
+   "minecraft:display_name": {
+    "value": "item.isekai:health_potion.name"
+   },
+   "minecraft:max_stack_size": 16,
+   "minecraft:rarity": "common",
+   "minecraft:use_animation": "drink",
+   "minecraft:use_modifiers": {
+    "use_duration": 1.2,
+    "movement_modifier": 0.6
+   },
+   "minecraft:food": {
+    "can_always_eat": true,
+    "nutrition": 0,
+    "saturation_modifier": 0
+   }
+  }
+ }
+}

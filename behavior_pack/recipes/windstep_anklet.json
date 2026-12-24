@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:windstep_anklet"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "fsf",
+   "s s",
+   "fsf"
+  ],
+  "key": {
+   "f": {
+    "item": "isekai:storm_feather"
+   },
+   "s": {
+    "item": "isekai:steel_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:storm_feather"
+   }
+  ],
+  "result": {
+   "item": "isekai:windstep_anklet",
+   "count": 1
+  }
+ }
+}

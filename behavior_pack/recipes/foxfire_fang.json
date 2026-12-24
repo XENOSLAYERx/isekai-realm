@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:foxfire_fang"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mrm",
+   "sws",
+   "msm"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:fox_bead"
+   },
+   "w": {
+    "item": "isekai:mythril_dagger"
+   },
+   "m": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:fox_bead"
+   }
+  ],
+  "result": {
+   "item": "isekai:foxfire_fang",
+   "count": 1
+  }
+ }
+}

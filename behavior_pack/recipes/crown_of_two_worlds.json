@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:crown_of_two_worlds"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "wdw",
+   "ooo"
+  ],
+  "key": {
+   "w": {
+    "item": "isekai:world_shard"
+   },
+   "d": {
+    "item": "isekai:demon_sigil"
+   },
+   "o": {
+    "item": "isekai:orichalcum_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:world_shard"
+   }
+  ],
+  "result": {
+   "item": "isekai:crown_of_two_worlds",
+   "count": 1
+  }
+ }
+}

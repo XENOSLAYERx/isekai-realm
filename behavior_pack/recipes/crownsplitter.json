@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:crownsplitter"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mrm",
+   "sws",
+   "msm"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:kings_crest"
+   },
+   "w": {
+    "item": "isekai:mythril_greatsword"
+   },
+   "m": {
+    "item": "isekai:mythril_ingot"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:kings_crest"
+   }
+  ],
+  "result": {
+   "item": "isekai:crownsplitter",
+   "count": 1
+  }
+ }
+}

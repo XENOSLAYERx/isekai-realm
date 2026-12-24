@@ -1,0 +1,22 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:ore_feature": {
+  "description": {
+   "identifier": "isekai:mythril_vein_feature"
+  },
+  "count": 5,
+  "replace_rules": [
+   {
+    "places_block": "isekai:mythril_vein",
+    "may_replace": [
+     "minecraft:stone",
+     "minecraft:deepslate",
+     "minecraft:granite",
+     "minecraft:diorite",
+     "minecraft:andesite",
+     "minecraft:tuff"
+    ]
+   }
+  ]
+ }
+}

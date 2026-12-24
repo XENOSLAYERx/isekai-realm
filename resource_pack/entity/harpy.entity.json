@@ -1,0 +1,45 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:harpy",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/harpy"
+   },
+   "geometry": {
+    "default": "geometry.isekai.harpy"
+   },
+   "animations": {
+    "walk": "animation.isekai.flyer.walk",
+    "idle": "animation.isekai.flyer.idle",
+    "attack": "animation.isekai.flyer.attack",
+    "look": "animation.common.look_at_target",
+    "fly": "animation.isekai.flyer.fly"
+   },
+   "scripts": {
+    "scale": "1.1",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.is_on_ground && query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look",
+     {
+      "fly": "!query.is_on_ground"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#8a5c98",
+    "overlay_color": "#e1badd"
+   }
+  }
+ }
+}

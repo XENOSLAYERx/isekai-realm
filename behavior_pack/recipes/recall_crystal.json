@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:recall_crystal"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " m ",
+   "mem",
+   " m "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:mana_crystal"
+   },
+   "e": {
+    "item": "minecraft:ender_pearl"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:mana_crystal"
+   }
+  ],
+  "result": {
+   "item": "isekai:recall_crystal",
+   "count": 2
+  }
+ }
+}

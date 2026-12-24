@@ -1,0 +1,46 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:guild_chestplate",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.guild_chestplate",
+   "minecraft:display_name": {
+    "value": "item.isekai:guild_chestplate.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:wearable": {
+    "slot": "slot.armor.chest",
+    "protection": 7
+   },
+   "minecraft:durability": {
+    "max_durability": 504
+   },
+   "minecraft:enchantable": {
+    "slot": "armor_torso",
+    "value": 14
+   },
+   "minecraft:rarity": "rare",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:armor",
+     "isekai:set_guild"
+    ]
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:steel_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

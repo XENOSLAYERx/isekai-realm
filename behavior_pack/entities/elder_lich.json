@@ -1,0 +1,191 @@
+{
+ "format_version": "1.26.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "isekai:elder_lich",
+   "is_summonable": true,
+   "is_spawnable": true,
+   "spawn_category": "monster"
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "isekai",
+     "elder_lich",
+     "mob",
+     "undead",
+     "boss",
+     "monster",
+     "isekai_foe"
+    ]
+   },
+   "minecraft:health": {
+    "value": 560,
+    "max": 560
+   },
+   "minecraft:collision_box": {
+    "width": 1.2,
+    "height": 3.1
+   },
+   "minecraft:movement": {
+    "value": 0.2
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:nameable": {},
+   "minecraft:is_hidden_when_invisible": {},
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:follow_range": {
+    "value": 32,
+    "max": 40
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1.0
+   },
+   "minecraft:fire_immune": {},
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "suffocation",
+      "deals_damage": "no"
+     },
+     {
+      "cause": "fall",
+      "deals_damage": "no"
+     },
+     {
+      "cause": "drowning",
+      "deals_damage": "no"
+     }
+    ]
+   },
+   "minecraft:jump.static": {},
+   "minecraft:movement.basic": {},
+   "minecraft:can_climb": {},
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "avoid_water": true,
+    "avoid_damage_blocks": true,
+    "can_open_doors": false
+   },
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:behavior.random_stroll": {
+    "priority": 7,
+    "speed_multiplier": 0.8
+   },
+   "minecraft:variable_max_auto_step": {
+    "base_value": 1.5,
+    "jump_prevented_value": 1.5
+   },
+   "minecraft:attack": {
+    "damage": 18
+   },
+   "minecraft:experience_reward": {
+    "on_death": "query.last_hit_by_player ? 297 : 0"
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 8,
+    "look_distance": 10,
+    "probability": 0.04
+   },
+   "minecraft:behavior.random_look_around": {
+    "priority": 9
+   },
+   "minecraft:behavior.hurt_by_target": {
+    "priority": 1,
+    "alert_same_type": false
+   },
+   "minecraft:behavior.nearest_attackable_target": {
+    "priority": 2,
+    "must_see": false,
+    "must_see_forget_duration": 6.0,
+    "reselect_targets": true,
+    "within_radius": 40.0,
+    "entity_types": [
+     {
+      "filters": {
+       "all_of": [
+        {
+         "any_of": [
+          {
+           "test": "is_family",
+           "subject": "other",
+           "operator": "==",
+           "value": "player"
+          },
+          {
+           "test": "is_family",
+           "subject": "other",
+           "operator": "==",
+           "value": "ally"
+          },
+          {
+           "test": "is_family",
+           "subject": "other",
+           "operator": "==",
+           "value": "isk_guard"
+          }
+         ]
+        }
+       ]
+      },
+      "max_dist": 40
+     }
+    ]
+   },
+   "minecraft:behavior.move_around_target": {
+    "priority": 4,
+    "destination_position_range": {
+     "range_min": 5.3999999999999995,
+     "range_max": 10.799999999999999
+    },
+    "destination_pos_spread_degrees": 110,
+    "height_difference_limit": 8
+   },
+   "minecraft:loot": {
+    "table": "loot_tables/isekai/elder_lich.json"
+   },
+   "minecraft:persistent": {},
+   "minecraft:boss": {
+    "hud_range": 55,
+    "name": "Vael-Morrow, the Elder Lich",
+    "should_darken_sky": false
+   }
+  },
+  "component_groups": {
+   "isekai:keep": {
+    "minecraft:persistent": {}
+   },
+   "isekai:gone": {
+    "minecraft:instant_despawn": {
+     "remove_child_entities": false
+    }
+   }
+  },
+  "events": {
+   "isekai:keep": {
+    "add": {
+     "component_groups": [
+      "isekai:keep"
+     ]
+    }
+   },
+   "isekai:despawn": {
+    "add": {
+     "component_groups": [
+      "isekai:gone"
+     ]
+    }
+   }
+  }
+ }
+}

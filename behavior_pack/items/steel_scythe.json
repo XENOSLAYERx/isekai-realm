@@ -1,0 +1,53 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:steel_scythe",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.steel_scythe",
+   "minecraft:display_name": {
+    "value": "item.isekai:steel_scythe.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 10,
+   "minecraft:durability": {
+    "max_durability": 620
+   },
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 12
+   },
+   "minecraft:rarity": "uncommon",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:weapon",
+     "isekai:scythe",
+     "minecraft:is_sword"
+    ]
+   },
+   "minecraft:swing_duration": {
+    "value": 0.6
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:cooldown": {
+    "category": "isk_tech",
+    "duration": 0.5
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:steel_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

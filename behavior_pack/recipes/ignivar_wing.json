@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:ignivar_wing"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mrm",
+   "sws",
+   "msm"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:dragon_heart"
+   },
+   "w": {
+    "item": "isekai:dragon_bow"
+   },
+   "m": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:dragon_heart"
+   }
+  ],
+  "result": {
+   "item": "isekai:ignivar_wing",
+   "count": 1
+  }
+ }
+}

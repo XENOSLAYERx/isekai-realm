@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:void_scythe"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mmm",
+   " sm",
+   " s "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:void_shard"
+   },
+   "s": {
+    "item": "isekai:orichalcum_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:void_shard"
+   }
+  ],
+  "result": {
+   "item": "isekai:void_scythe",
+   "count": 1
+  }
+ }
+}

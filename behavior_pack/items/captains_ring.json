@@ -1,0 +1,24 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:captains_ring",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.captains_ring",
+   "minecraft:display_name": {
+    "value": "item.isekai:captains_ring.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:rarity": "uncommon",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:accessory"
+    ]
+   }
+  }
+ }
+}

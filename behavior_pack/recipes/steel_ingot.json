@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:steel_ingot"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "ss",
+   "sc"
+  ],
+  "key": {
+   "s": {
+    "item": "isekai:iron_scrap"
+   },
+   "c": {
+    "item": "minecraft:coal"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:iron_scrap"
+   }
+  ],
+  "result": {
+   "item": "isekai:steel_ingot",
+   "count": 1
+  }
+ }
+}

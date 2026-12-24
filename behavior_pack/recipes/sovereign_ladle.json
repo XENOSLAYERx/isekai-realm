@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:sovereign_ladle"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mrm",
+   "sws",
+   "msm"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:sovereign_jelly"
+   },
+   "w": {
+    "item": "isekai:mythril_staff"
+   },
+   "m": {
+    "item": "isekai:mythril_ingot"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:sovereign_jelly"
+   }
+  ],
+  "result": {
+   "item": "isekai:sovereign_ladle",
+   "count": 1
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:void_bow"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " mt",
+   "m t",
+   " mt"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:void_shard"
+   },
+   "t": {
+    "item": "minecraft:string"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:void_shard"
+   }
+  ],
+  "result": {
+   "item": "isekai:void_bow",
+   "count": 1
+  }
+ }
+}

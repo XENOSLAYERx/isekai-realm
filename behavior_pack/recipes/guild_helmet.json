@@ -1,0 +1,29 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:guild_helmet"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mmm",
+   "m m"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:steel_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:guild_helmet",
+   "count": 1
+  }
+ }
+}

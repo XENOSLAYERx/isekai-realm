@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:sages_monocle"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "oo ",
+   "og ",
+   "  o"
+  ],
+  "key": {
+   "o": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "g": {
+    "item": "isekai:petrified_eye"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:orichalcum_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:sages_monocle",
+   "count": 1
+  }
+ }
+}

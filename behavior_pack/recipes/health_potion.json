@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:health_potion"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " h ",
+   "mgm",
+   " b "
+  ],
+  "key": {
+   "h": {
+    "item": "isekai:slime_core"
+   },
+   "m": {
+    "item": "minecraft:sweet_berries"
+   },
+   "g": {
+    "item": "minecraft:glass_bottle"
+   },
+   "b": {
+    "item": "isekai:bone_dust"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:slime_core"
+   }
+  ],
+  "result": {
+   "item": "isekai:health_potion",
+   "count": 2
+  }
+ }
+}

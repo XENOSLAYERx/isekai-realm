@@ -1,0 +1,53 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:mythril_bow",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.mythril_bow",
+   "minecraft:display_name": {
+    "value": "item.isekai:mythril_bow.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 8,
+   "minecraft:durability": {
+    "max_durability": 882
+   },
+   "minecraft:enchantable": {
+    "slot": "bow",
+    "value": 12
+   },
+   "minecraft:rarity": "rare",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:weapon",
+     "isekai:bow",
+     "minecraft:is_sword"
+    ]
+   },
+   "minecraft:swing_duration": {
+    "value": 0.4
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:cooldown": {
+    "category": "isk_tech",
+    "duration": 0.5
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:mythril_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

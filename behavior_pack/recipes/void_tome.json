@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:void_tome"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mcm",
+   "cbc",
+   "mcm"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:void_shard"
+   },
+   "c": {
+    "item": "isekai:mana_crystal"
+   },
+   "b": {
+    "item": "minecraft:book"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:void_shard"
+   }
+  ],
+  "result": {
+   "item": "isekai:void_tome",
+   "count": 1
+  }
+ }
+}

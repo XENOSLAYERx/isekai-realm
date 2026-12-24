@@ -1,0 +1,53 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:dragon_sword",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.dragon_sword",
+   "minecraft:display_name": {
+    "value": "item.isekai:dragon_sword.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 17,
+   "minecraft:durability": {
+    "max_durability": 2200
+   },
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 12
+   },
+   "minecraft:rarity": "epic",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:weapon",
+     "isekai:sword",
+     "minecraft:is_sword"
+    ]
+   },
+   "minecraft:swing_duration": {
+    "value": 0.4
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:cooldown": {
+    "category": "isk_tech",
+    "duration": 0.5
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:dragon_scale"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

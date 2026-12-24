@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:steel_staff"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " cm",
+   " sc",
+   "s  "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:steel_ingot"
+   },
+   "s": {
+    "item": "minecraft:stick"
+   },
+   "c": {
+    "item": "isekai:mana_crystal"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:steel_staff",
+   "count": 1
+  }
+ }
+}

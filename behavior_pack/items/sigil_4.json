@@ -1,0 +1,19 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:sigil_4",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.sigil_4",
+   "minecraft:display_name": {
+    "value": "item.isekai:sigil_4.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:rarity": "uncommon"
+  }
+ }
+}

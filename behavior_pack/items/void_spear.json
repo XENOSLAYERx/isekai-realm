@@ -1,0 +1,53 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:void_spear",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.void_spear",
+   "minecraft:display_name": {
+    "value": "item.isekai:void_spear.name"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 20,
+   "minecraft:durability": {
+    "max_durability": 3000
+   },
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 12
+   },
+   "minecraft:rarity": "epic",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:weapon",
+     "isekai:spear",
+     "minecraft:is_sword"
+    ]
+   },
+   "minecraft:swing_duration": {
+    "value": 0.45
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:cooldown": {
+    "category": "isk_tech",
+    "duration": 0.5
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "isekai:void_shard"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

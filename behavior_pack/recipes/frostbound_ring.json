@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:frostbound_ring"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " e ",
+   "m m",
+   " m "
+  ],
+  "key": {
+   "e": {
+    "item": "isekai:petrified_eye"
+   },
+   "m": {
+    "item": "isekai:mythril_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:petrified_eye"
+   }
+  ],
+  "result": {
+   "item": "isekai:frostbound_ring",
+   "count": 1
+  }
+ }
+}

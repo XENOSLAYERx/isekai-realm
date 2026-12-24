@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:first_oath"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " v ",
+   "wdw",
+   " s "
+  ],
+  "key": {
+   "v": {
+    "item": "isekai:void_iris"
+   },
+   "w": {
+    "item": "isekai:world_shard"
+   },
+   "d": {
+    "item": "isekai:dawnless"
+   },
+   "s": {
+    "item": "isekai:hellbrand"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:void_iris"
+   }
+  ],
+  "result": {
+   "item": "isekai:first_oath",
+   "count": 1
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:dragon_bow"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " mt",
+   "m t",
+   " mt"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:dragon_scale"
+   },
+   "t": {
+    "item": "minecraft:string"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:dragon_scale"
+   }
+  ],
+  "result": {
+   "item": "isekai:dragon_bow",
+   "count": 1
+  }
+ }
+}

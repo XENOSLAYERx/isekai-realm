@@ -1,0 +1,24 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:world_shard",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.world_shard",
+   "minecraft:display_name": {
+    "value": "item.isekai:world_shard.name"
+   },
+   "minecraft:max_stack_size": 64,
+   "minecraft:rarity": "epic",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:material"
+    ]
+   }
+  }
+ }
+}

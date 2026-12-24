@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:colossus_heart"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mrm",
+   "sws",
+   "msm"
+  ],
+  "key": {
+   "r": {
+    "item": "isekai:colossus_core"
+   },
+   "w": {
+    "item": "isekai:sunsteel_spear"
+   },
+   "m": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "s": {
+    "item": "isekai:soul_shard"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:colossus_core"
+   }
+  ],
+  "result": {
+   "item": "isekai:colossus_heart",
+   "count": 1
+  }
+ }
+}

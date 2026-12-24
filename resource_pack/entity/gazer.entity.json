@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:gazer",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/gazer"
+   },
+   "geometry": {
+    "default": "geometry.isekai.gazer"
+   },
+   "animations": {
+    "walk": "animation.isekai.floater.walk",
+    "idle": "animation.isekai.floater.idle",
+    "attack": "animation.isekai.floater.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.15",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#984964",
+    "overlay_color": "#cc9e95"
+   }
+  }
+ }
+}

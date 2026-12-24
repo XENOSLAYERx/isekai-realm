@@ -1,0 +1,41 @@
+{
+ "resource_pack_name": "isekai",
+ "texture_name": "atlas.terrain",
+ "padding": 8,
+ "num_mip_levels": 4,
+ "texture_data": {
+  "isekai_mythril_vein": {
+   "textures": "textures/blocks/isekai/mythril_vein"
+  },
+  "isekai_orichalcum_vein": {
+   "textures": "textures/blocks/isekai/orichalcum_vein"
+  },
+  "isekai_mana_vein": {
+   "textures": "textures/blocks/isekai/mana_vein"
+  },
+  "isekai_waystone": {
+   "textures": "textures/blocks/isekai/waystone"
+  },
+  "isekai_quest_board": {
+   "textures": "textures/blocks/isekai/quest_board"
+  },
+  "isekai_boss_altar": {
+   "textures": "textures/blocks/isekai/boss_altar"
+  },
+  "isekai_mana_cluster": {
+   "textures": "textures/blocks/isekai/mana_cluster"
+  },
+  "isekai_rune_lamp": {
+   "textures": "textures/blocks/isekai/rune_lamp"
+  },
+  "isekai_rune_floor": {
+   "textures": "textures/blocks/isekai/rune_floor"
+  },
+  "isekai_aether_brick": {
+   "textures": "textures/blocks/isekai/aether_brick"
+  },
+  "isekai_void_brick": {
+   "textures": "textures/blocks/isekai/void_brick"
+  }
+ }
+}

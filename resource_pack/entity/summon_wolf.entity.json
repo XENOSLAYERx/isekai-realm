@@ -1,0 +1,41 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:summon_wolf",
+   "materials": {
+    "default": "entity_alphablend"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/summon_wolf"
+   },
+   "geometry": {
+    "default": "geometry.isekai.summon_wolf"
+   },
+   "animations": {
+    "walk": "animation.isekai.quad.walk",
+    "idle": "animation.isekai.quad.idle",
+    "attack": "animation.isekai.quad.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.0",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#85bded",
+    "overlay_color": "#e0fcfd"
+   }
+  }
+ }
+}

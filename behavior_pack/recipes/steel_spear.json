@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:steel_spear"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "  m",
+   " s ",
+   "s  "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:steel_ingot"
+   },
+   "s": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:steel_spear",
+   "count": 1
+  }
+ }
+}

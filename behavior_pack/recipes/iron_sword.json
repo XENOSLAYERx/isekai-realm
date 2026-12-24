@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:iron_sword"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " m ",
+   " m ",
+   " s "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:iron_scrap"
+   },
+   "s": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:iron_scrap"
+   }
+  ],
+  "result": {
+   "item": "isekai:iron_sword",
+   "count": 1
+  }
+ }
+}

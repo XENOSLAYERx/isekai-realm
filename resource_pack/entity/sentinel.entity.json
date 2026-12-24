@@ -1,0 +1,41 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:sentinel",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/sentinel"
+   },
+   "geometry": {
+    "default": "geometry.isekai.sentinel"
+   },
+   "animations": {
+    "walk": "animation.isekai.biped.walk",
+    "idle": "animation.isekai.biped.idle",
+    "attack": "animation.isekai.biped.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.15",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack",
+     "look"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#7c785e",
+    "overlay_color": "#baebc8"
+   }
+  }
+ }
+}

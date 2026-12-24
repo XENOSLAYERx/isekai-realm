@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:void_staff"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " cm",
+   " sc",
+   "s  "
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:void_shard"
+   },
+   "s": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "c": {
+    "item": "isekai:mana_crystal"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:void_shard"
+   }
+  ],
+  "result": {
+   "item": "isekai:void_staff",
+   "count": 1
+  }
+ }
+}

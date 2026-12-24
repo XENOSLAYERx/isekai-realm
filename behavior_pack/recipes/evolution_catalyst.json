@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:evolution_catalyst"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "sds",
+   "dgd",
+   "sds"
+  ],
+  "key": {
+   "s": {
+    "item": "isekai:soul_shard"
+   },
+   "d": {
+    "item": "isekai:mana_crystal"
+   },
+   "g": {
+    "item": "isekai:golem_core"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:soul_shard"
+   }
+  ],
+  "result": {
+   "item": "isekai:evolution_catalyst",
+   "count": 1
+  }
+ }
+}

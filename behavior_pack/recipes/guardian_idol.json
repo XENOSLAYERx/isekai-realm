@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:guardian_idol"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "gog",
+   "oco",
+   "gog"
+  ],
+  "key": {
+   "g": {
+    "item": "isekai:ancient_gear"
+   },
+   "o": {
+    "item": "isekai:orichalcum_ingot"
+   },
+   "c": {
+    "item": "isekai:golem_core"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:ancient_gear"
+   }
+  ],
+  "result": {
+   "item": "isekai:guardian_idol",
+   "count": 1
+  }
+ }
+}

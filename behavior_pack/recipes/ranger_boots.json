@@ -1,0 +1,29 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:ranger_boots"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "m m",
+   "m m"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:thick_hide"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:thick_hide"
+   }
+  ],
+  "result": {
+   "item": "isekai:ranger_boots",
+   "count": 1
+  }
+ }
+}

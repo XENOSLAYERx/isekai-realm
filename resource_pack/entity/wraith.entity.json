@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:wraith",
+   "materials": {
+    "default": "entity_alphablend"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/wraith"
+   },
+   "geometry": {
+    "default": "geometry.isekai.wraith"
+   },
+   "animations": {
+    "walk": "animation.isekai.floater.walk",
+    "idle": "animation.isekai.floater.idle",
+    "attack": "animation.isekai.floater.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "1.0",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#3a4361",
+    "overlay_color": "#a5cad6"
+   }
+  }
+ }
+}

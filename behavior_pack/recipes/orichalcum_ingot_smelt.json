@@ -1,0 +1,19 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_furnace": {
+  "description": {
+   "identifier": "isekai:orichalcum_ingot_smelt"
+  },
+  "tags": [
+   "furnace",
+   "blast_furnace"
+  ],
+  "input": "isekai:orichalcum_ore",
+  "output": "isekai:orichalcum_ingot",
+  "unlock": [
+   {
+    "item": "isekai:orichalcum_ore"
+   }
+  ]
+ }
+}

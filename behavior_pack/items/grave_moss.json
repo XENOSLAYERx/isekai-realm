@@ -1,0 +1,24 @@
+{
+ "format_version": "1.26.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "isekai:grave_moss",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "isekai.grave_moss",
+   "minecraft:display_name": {
+    "value": "item.isekai:grave_moss.name"
+   },
+   "minecraft:max_stack_size": 64,
+   "minecraft:rarity": "common",
+   "minecraft:tags": {
+    "tags": [
+     "isekai:material"
+    ]
+   }
+  }
+ }
+}

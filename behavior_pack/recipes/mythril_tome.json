@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "isekai:mythril_tome"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "mcm",
+   "cbc",
+   "mcm"
+  ],
+  "key": {
+   "m": {
+    "item": "isekai:mythril_ingot"
+   },
+   "c": {
+    "item": "isekai:mana_crystal"
+   },
+   "b": {
+    "item": "minecraft:book"
+   }
+  },
+  "unlock": [
+   {
+    "item": "isekai:mythril_ingot"
+   }
+  ],
+  "result": {
+   "item": "isekai:mythril_tome",
+   "count": 1
+  }
+ }
+}

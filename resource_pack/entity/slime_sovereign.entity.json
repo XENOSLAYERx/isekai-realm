@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "isekai:slime_sovereign",
+   "materials": {
+    "default": "entity_alphablend"
+   },
+   "textures": {
+    "default": "textures/entity/isekai/slime_sovereign"
+   },
+   "geometry": {
+    "default": "geometry.isekai.slime_sovereign"
+   },
+   "animations": {
+    "walk": "animation.isekai.blob.walk",
+    "idle": "animation.isekai.blob.idle",
+    "attack": "animation.isekai.blob.attack",
+    "look": "animation.common.look_at_target"
+   },
+   "scripts": {
+    "scale": "3.2",
+    "animate": [
+     "idle",
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     "attack"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.isekai.mob"
+   ],
+   "spawn_egg": {
+    "base_color": "#a85dcd",
+    "overlay_color": "#ebb9ee"
+   }
+  }
+ }
+}
