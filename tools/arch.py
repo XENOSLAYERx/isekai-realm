@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 import nbt
 from common import BP, wj, shade, hexc, mix
-SAMPLES = os.environ.get('BEDROCK_SAMPLES', '/tmp/claude-0/s/642931975772/scratchpad/samples/bs')
+SAMPLES = os.environ.get('BEDROCK_SAMPLES', '/tmp/isekai-preview/samples/bs')
 _d = json.load(open(SAMPLES+'/metadata/vanilladata_modules/mojang-blocks.json')); PROP = {x['name']: [p['name'] for p in x.get('properties', [])] for x in _d['data_items']}; VAL = {p['name']: [v['value'] for v in p['values']] for p in _d['block_properties']}
 OWN = {'waystone', 'quest_board', 'boss_altar', 'mana_cluster', 'rune_lamp', 'rune_floor', 'aether_brick', 'void_brick'}
 AIR = 'air'; E, W, S, N = 0, 1, 2, 3   # stair directions: the way they climb

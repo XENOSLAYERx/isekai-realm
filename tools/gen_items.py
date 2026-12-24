@@ -5,7 +5,7 @@ from common import *
 from data_items import *
 import item_models as IM
 from sculpt import rotm
-SC_ = os.environ.get('ISK_SCRATCH', '/tmp/claude-0/s/642931975772/scratchpad')
+SC_ = os.environ.get('ISK_SCRATCH', '/tmp/isekai-preview')
 def euler(R):   # inverse of rotm: R = Rz(-rz) Ry(ry) Rx(-rx)
     ry = math.asin(max(-1, min(1, -R[2, 0]))); rx = -math.atan2(R[2, 1], R[2, 2]); rz = -math.atan2(R[1, 0], R[0, 0]); return [round(math.degrees(v), 2) for v in (rx, ry, rz)]
 import math

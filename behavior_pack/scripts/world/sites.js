@@ -32,6 +32,7 @@ function survey0(dim, x, z) {
 // ---- planning ----------------------------------------------------------------------------------------------------------
 const WET = ["ocean", "river", "deep_ocean", "cold_ocean", "lukewarm_ocean"];
 function* planner() {
+  worldDoc().sites.eidra ??= { t: "eidra", k: "eidra", ...EIDRA_AT, d: DIMS.spirit }; // fixed place in its own realm; must exist before any gate can be used
   const W = worldDoc(), dim = world.getDimension("overworld"), sp = world.getDefaultSpawnLocation(), o = { x: Math.abs(sp.x) > 3e5 ? 0 : sp.x, z: Math.abs(sp.z) > 3e5 ? 0 : sp.z }, seed = hashStr(world.seed ?? "0"); W.o = o; const used = []; let i = 0;
   for (const [t, r, bio] of PLAN) {
     if (W.sites[t]) { used.push(W.sites[t]); continue; } const a0 = hash(seed, 77) * 6.283 + i * 2.39996, D = SITES[t].size; let best = null;
@@ -39,7 +40,7 @@ function* planner() {
     for (let k = 0; k < 7 && !(best?.s > 2.2); k++) { const a = a0 + k * 1.1 * (k % 2 ? 1 : -1), anc = { x: o.x + Math.cos(a) * r, y: 64, z: o.z + Math.sin(a) * r }; const cand = [{ p: anc, s: 0 }]; for (let b = 0; b < Math.min(3, bio.length); b++) { let q; try { q = dim.calculateClosestBiomeFromSeed(anc, "minecraft:" + bio[b]); } catch { } yield; if (q) { cand.push({ p: q, s: 3 - b * .4 - distXZ(q, anc) / 400 }); if (b === 0 && distXZ(q, anc) < 200) break; } } for (const c of cand) { const near = used.some(u => distXZ(centre(u), c.p) < 170 + Math.max(...D) / 2); c.s -= near ? 9 : yield* wetAt(c.p); if (!best || c.s > best.s) best = c; } }
     const s = { t, x: Math.round(best.p.x - D[0] / 2), z: Math.round(best.p.z - D[2] / 2), y: 60, k: t }; W.sites[t] = s; used.push(s); touchWorld(); i++; yield;
   }
-  W.sites.eidra ??= { t: "eidra", k: "eidra", ...EIDRA_AT, d: DIMS.spirit }; W.planned = 1; touchWorld(); flushWorld(); emit("planned");
+  W.planned = 1; touchWorld(); flushWorld(); emit("planned");
 }
 /** Small places, one candidate per grid cell. Returns the plan or null when the cell is empty. */
 function cell(cx, cz) {

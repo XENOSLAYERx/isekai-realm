@@ -2,7 +2,7 @@
 import re, copy
 from sculpt import *
 import sculpt as SC
-SAMPLES = os.environ.get('BEDROCK_SAMPLES', '/tmp/claude-0/s/642931975772/scratchpad/samples/bs')
+SAMPLES = os.environ.get('BEDROCK_SAMPLES', '/tmp/isekai-preview/samples/bs')
 RACES = ['human', 'elf', 'dark_elf', 'dwarf', 'beastkin', 'demon', 'vampire', 'oni', 'dragonkin', 'slime', 'angel', 'fallen_angel', 'spirit', 'skeleton', 'lich', 'fairy', 'werewolf', 'automaton']
 FORMS = ['none', 'heros_radiance', 'sylvan_avatar', 'eclipse_blade', 'titan_forge', 'beast_king', 'demon_awakening', 'true_vampire', 'oni_rage', 'dragonification', 'slime_sovereign', 'angelic_ascension', 'fallen_descent', 'spirit_avatar', 'bone_emperor', 'lich_ascendant', 'fairy_queen', 'lunar_beast', 'overdrive', 'berserker', 'elemental_manifestation', 'ultimate_awakening']
 F_, S_, B_, T_, K_, C_ = 'fur', 'skin', 'bone', 'metal', 'crystal', 'cloth'

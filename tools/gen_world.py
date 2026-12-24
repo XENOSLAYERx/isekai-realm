@@ -8,7 +8,7 @@ except ImportError: sites_b = None
 ALL = {**sites_a.SITES, **(sites_b.SITES if sites_b else {})}
 def one(n):
     s = ALL[n](); d = s.write()
-    if '--prev' in sys.argv: s.preview(os.environ.get('PREV', '/tmp/claude-0/s/642931975772/scratchpad')+f'/w_{n}.png', 5)
+    if '--prev' in sys.argv: s.preview(os.environ.get('PREV', '/tmp/isekai-preview')+f'/w_{n}.png', 5)
     return n, d, sorted(arch.MISS)
 def build(names=None):
     from multiprocessing import Pool

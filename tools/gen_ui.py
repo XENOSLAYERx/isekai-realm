@@ -1,7 +1,7 @@
 """HUD glyph sheet, menu icons, race portraits, rank badges and pack icons. All drawn from code."""
 import math, subprocess, os
 from common import *
-SC = os.environ.get('ISK_SCRATCH', '/tmp/claude-0/s/642931975772/scratchpad')
+SC = os.environ.get('ISK_SCRATCH', '/tmp/isekai-preview')
 EL = dict(fire='#ff7a2a', water='#3aa8ff', wind='#9af0c0', earth='#c89858', lightning='#ffe85a', ice='#a0ecff', light='#fff2a8', darkness='#7a3ad0', space='#8a6aff', gravity='#b04aff', time='#e8c868', healing='#7aff9a', summoning='#5ae0d0', necromancy='#6affa0', blood='#e02a48', spirit='#8ae8ff', chaos='#ff4ad0', physical='#f4f0e4')
 UQS = ['berserker', 'sword_saint', 'executioner', 'phantom', 'arcane_architect', 'elemental_sovereign', 'spell_eater', 'spatial_weaver', 'great_sage', 'merchant_king', 'world_walker', 'alchemist', 'predator', 'soul_archive', 'fate_manipulator', 'absolute_adaptation']
 N = 256; pi = math.pi

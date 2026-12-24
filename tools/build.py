@@ -27,7 +27,14 @@ def validate():
     for f in glob.glob(BP+'/**/*.json', recursive=True)+glob.glob(RP+'/**/*.json', recursive=True):
         try: json.load(open(f))
         except Exception as e: bad += 1; print('BAD', f, e)
-    print('json files ok' if not bad else f'{bad} bad json files'); return bad
+    import subprocess, tempfile
+    from concurrent.futures import ThreadPoolExecutor
+    def syntax(f):   # a script that does not parse stops the whole pack from loading, so it must never be packaged
+        r = subprocess.run(['node', '--input-type=module', '--check'], stdin=open(f), capture_output=True, text=True); return f, r.returncode, r.stderr[:300]
+    with ThreadPoolExecutor(4) as ex:
+        for f, rc, err in ex.map(syntax, glob.glob(BP+'/scripts/**/*.js', recursive=True)):
+            if rc: bad += 1; print('BAD SCRIPT', f, err)
+    print('json and scripts ok' if not bad else f'{bad} bad files'); return bad
 def pack():
     d = ROOT+'/dist'; os.makedirs(d, exist_ok=True); o = d+'/Isekai-Rebirth.mcaddon'
     with zipfile.ZipFile(o, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
@@ -37,4 +44,6 @@ def pack():
     print(o, round(os.path.getsize(o)/1e6, 2), 'MB'); return o
 if __name__ == '__main__':
     if '--pack-only' not in sys.argv: L = generate('--fast' in sys.argv); lang(L)
-    manifests(); bad = validate(); pack(); sys.exit(1 if bad else 0)
+    manifests(); bad = validate()
+    if bad: sys.exit('not packaged')
+    import check; pack()
